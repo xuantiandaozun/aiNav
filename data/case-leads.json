@@ -1,5 +1,65 @@
 [
   {
+    "id": "1y82swy",
+    "title": "I'm an industrial maintenance technician who got frustrated with CMMS software, so I built my own.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y82swy/im_an_industrial_maintenance_technician_who_got/",
+    "excerpt": "I'm an industrial maintenance technician who got frustrated with CMMS software, so I built my own. One of my biggest frustrations with maintenance is troublesho…",
+    "createdAt": "2026-11-29T02:02:07.000Z"
+  },
+  {
+    "id": "1y82gi6",
+    "title": "Detailers Direct - A marketplace that connects South Florida car owners with mobile detailers",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y82gi6/detailers_direct_a_marketplace_that_connects/",
+    "excerpt": "I spent three years running my own mobile detailing business in South Florida, and I built this around a problem I kept running into: car owners didn't have a s…",
+    "createdAt": "2026-11-29T01:44:20.000Z"
+  },
+  {
+    "id": "1y82d9t",
+    "title": "Built an autonomous maze-solving robot with an Arduino UNO R4 WiFi (won 1st place at UCI's 2026 robotics competition)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y82d9t/built_an_autonomous_mazesolving_robot_with_an/",
+    "excerpt": "![video](ehbgg6gfhg4i1 \"Competition Video\") Hey everyone! I wanted to share a robotics project I've been working on called Pathfinder. I built it as part of UCI…",
+    "createdAt": "2026-11-29T01:39:43.000Z"
+  },
+  {
+    "id": "1y826x5",
+    "title": "I have resources, a team, and investment capacity, but I'm struggling with the one thing that matters most: finding the right idea.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y826x5/i_have_resources_a_team_and_investment_capacity/",
+    "excerpt": "&#x200B; I have access to developers, people who can handle operations, potential investment, and a team to execute. I'm not limited to building everything myse…",
+    "createdAt": "2026-11-29T01:30:49.000Z"
+  },
+  {
+    "id": "1y80bcl",
+    "title": "Made a free site for vibe coded browser games",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y80bcl/made_a_free_site_for_vibe_coded_browser_games/",
+    "excerpt": "I made a website for games built with AI where you can publish your game with 1 prompt. So many games are getting made right now, and I played a few really crea…",
+    "createdAt": "2026-11-28T23:59:57.000Z"
+  },
+  {
+    "id": "1y7yp10",
+    "title": "Using personal AI subscription in 3rd party apps",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 2,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y7yp10/using_personal_ai_subscription_in_3rd_party_apps/",
+    "excerpt": "Hello everyone I was playing a game and an idea occurred to me. What if I could ask AI for an advice in game. I have my personal subscription. I can ask AI sepa…",
+    "createdAt": "2026-11-28T22:42:33.000Z"
+  },
+  {
     "id": "1y79x7x",
     "title": "37+ Sports & 1500+ leagues & Live TV Subtitles Generation & Translation in one media player. Everyone has a TV and love films and sports, so you may fall in love with this (Also a gift for the community below)",
     "sourceName": "Reddit · r/SideProject",
@@ -1138,65 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xvk0rx/built_an_digging_tool_with_the_discogs_api/",
     "excerpt": "Hi all, So I’m a DJ and I usually mix vinyl records. That being said, I usually have like 100s of Discogs tabs open for releases I might be interested in. All o…",
     "createdAt": "2026-11-13T21:17:08.000Z"
-  },
-  {
-    "id": "1xuvcfu",
-    "title": "Tired of guessing Chinese characters, so I built my own keyboard",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xuvcfu/tired_of_guessing_chinese_characters_so_i_built/",
-    "excerpt": "I’m learning Chinese, and one of my biggest frustrations is texting. I can understand some Chinese and know how to pronounce quite a few words, but I still stru…",
-    "createdAt": "2026-11-13T01:55:30.000Z"
-  },
-  {
-    "id": "1xuv8x5",
-    "title": "I built a paste-in playbook that lets an AI assistant buy Japan- and Korea-only items for you, with one all-in price",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xuv8x5/i_built_a_pastein_playbook_that_lets_an_ai/",
-    "excerpt": "Disclosure up front: I work at Buy&Ship, a company that buys from Japanese and Korean stores and ships overseas. This is a side project I built at work, and I'd…",
-    "createdAt": "2026-11-13T01:50:47.000Z"
-  },
-  {
-    "id": "1xuv5pu",
-    "title": "I built a desktop app for switching between AI coding tools in one conversation",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xuv5pu/i_built_a_desktop_app_for_switching_between_ai/",
-    "excerpt": "I switch between Claude Code, Codex, and Copilot in VS Code. Sometimes I hit a limit; sometimes I want another agent’s take on a problem. The frustrating part i…",
-    "createdAt": "2026-11-13T01:46:28.000Z"
-  },
-  {
-    "id": "1xuutte",
-    "title": "If you wished to add hand-written apple notes on notion",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xuutte/if_you_wished_to_add_handwritten_apple_notes_on/",
-    "excerpt": "# You can now add Apple Pencil notes to notion Hello…people like me who wants to keep their life documented and prefers keeping all those document all at once, …",
-    "createdAt": "2026-11-13T01:30:25.000Z"
-  },
-  {
-    "id": "1xuulnx",
-    "title": "I built a running app that rewrites your training plan when real life gets in the way. Roast it",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xuulnx/i_built_a_running_app_that_rewrites_your_training/",
-    "excerpt": "Before and after work for the past few weeks I've been building Long Splice, a running-plan app for Android. The problem I wanted to fix: most plans are a fixed…",
-    "createdAt": "2026-11-13T01:19:24.000Z"
-  },
-  {
-    "id": "1xuuj4q",
-    "title": "BroBot - A Minecraft Java teammate you can give jobs to in chat",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xuuj4q/brobot_a_minecraft_java_teammate_you_can_give/",
-    "excerpt": "I've been building BroBot with help from Claude and Codex. It's a desktop app for Windows and Mac that puts a bot into Minecraft Java as another player. I'm the…",
-    "createdAt": "2026-11-13T01:16:12.000Z"
   }
 ]
