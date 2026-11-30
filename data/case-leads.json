@@ -1,5 +1,85 @@
 [
   {
+    "id": "1y8vo5a",
+    "title": "I got tired of packing from my Notes app, so we built an app for it",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8vo5a/i_got_tired_of_packing_from_my_notes_app_so_we/",
+    "excerpt": "For years, every one of my trips started the same way: a messy list in the Notes app, crossing things off, and still forgetting something. The worst part was th…",
+    "createdAt": "2026-11-30T01:49:50.000Z"
+  },
+  {
+    "id": "1y8vn92",
+    "title": "I built CineGuesser — a free multiplayer movie, TV & anime trivia game with 16 modes",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8vn92/i_built_cineguesser_a_free_multiplayer_movie_tv/",
+    "excerpt": "I've been building a browser-based film, TV, and anime guessing game that goes beyond the usual daily single-frame format, and just pushed it live at https://ci…",
+    "createdAt": "2026-11-30T01:48:42.000Z"
+  },
+  {
+    "id": "1y8vkyh",
+    "title": "I built a free iOS app that scans your entire board game shelf from 1 photo — looking for honest feedback (Plyo)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8vkyh/i_built_a_free_ios_app_that_scans_your_entire/",
+    "excerpt": "Hey r/SideProject! Like a lot of board gamers, I kept buying games, forgetting who I lent them to, and spending 20 minutes every game night trying to pick what …",
+    "createdAt": "2026-11-30T01:45:28.000Z"
+  },
+  {
+    "id": "1y8vhhz",
+    "title": "I kept losing files on my Mac, so I built a search that finds them the way I remember the",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8vhhz/i_kept_losing_files_on_my_mac_so_i_built_a_search/",
+    "excerpt": "Spotlight only works if you remember the file name. I never do. I remember \"the short version of the pitch deck\" or \"that PDF from last week\". So I built Rover.…",
+    "createdAt": "2026-11-30T01:40:46.000Z"
+  },
+  {
+    "id": "1y8vfj4",
+    "title": "Inner Peas - Vegan Recipes app for Android",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8vfj4/inner_peas_vegan_recipes_app_for_android/",
+    "excerpt": "I built Inner Peas app to help find the best vegan recipes! Whether you are whipping up a quick 20-minute weeknight vegan dinner, crisping golden snacks in the …",
+    "createdAt": "2026-11-30T01:37:58.000Z"
+  },
+  {
+    "id": "1y8vci7",
+    "title": "Wallet Analysis — looking for 10 people to try a free spending analyzer with their own statements",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8vci7/wallet_analysis_looking_for_10_people_to_try_a/",
+    "excerpt": "I built this app, it's live and free to try: a spending analyzer for credit card statements. You upload your own CSV / Excel / PDF statements in your browser, i…",
+    "createdAt": "2026-11-30T01:33:41.000Z"
+  },
+  {
+    "id": "1y8v9jk",
+    "title": "I built a Google Voice workspace around what happens after I hang up",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y8v9jk/i_built_a_google_voice_workspace_around_what/",
+    "excerpt": "I use Google Voice for sales. The part that kept tripping me up wasn’t making the call. It was remembering what I promised while I was already pulling up the ne…",
+    "createdAt": "2026-11-30T01:29:38.000Z"
+  },
+  {
+    "id": "1y8qtma",
+    "title": "Test for a Test - Submit what you've built, test others",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y8qtma/test_for_a_test_submit_what_youve_built_test/",
+    "excerpt": "We are all trying to get users to our sites and get feedback on what we've built. Here's a **simple test for a test**. Just add your own URL - and then try out …",
+    "createdAt": "2026-11-29T22:03:20.000Z"
+  },
+  {
     "id": "1y82swy",
     "title": "I'm an industrial maintenance technician who got frustrated with CMMS software, so I built my own.",
     "sourceName": "Reddit · r/SideProject",
@@ -1118,85 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvpzqr/i_built_a_sprite_atlas_packer_that_runs_entirely/",
     "excerpt": "I'm a PixiJS developer by day, and I wanted a sprite sheet packer I could open in a browser tab instead of installing a desktop app. So I built OptiSheet: [http…",
     "createdAt": "2026-11-14T01:41:37.000Z"
-  },
-  {
-    "id": "1xvpz80",
-    "title": "I built a Mac browser for running many accounts: each one gets its own Safari, its own cookies and its own IP",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvpz80/i_built_a_mac_browser_for_running_many_accounts/",
-    "excerpt": "What it does: * Every account lives in its own profile: a separate Safari with its own cookies, logins and history. Nothing is shared between them. * Every prof…",
-    "createdAt": "2026-11-14T01:40:56.000Z"
-  },
-  {
-    "id": "1xvpz1p",
-    "title": "I built a 74 MB replacement for Acer's NitroSense because I was tired of fan noise and bloat",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvpz1p/i_built_a_74_mb_replacement_for_acers_nitrosense/",
-    "excerpt": "My Acer Nitro 16 is a great machine but NitroSense felt like a control panel that forgot it was a control panel. So over the last weeks I built NitroLite, an op…",
-    "createdAt": "2026-11-14T01:40:41.000Z"
-  },
-  {
-    "id": "1xvpwvh",
-    "title": "made 2 mac apps because i was too broke to buy them, now wondering if i can sell them lol",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvpwvh/made_2_mac_apps_because_i_was_too_broke_to_buy/",
-    "excerpt": "so i’m a final year student computer science student and money’s been rough since i'm a fresher and teh market needs someone with decades of experience for pean…",
-    "createdAt": "2026-11-14T01:37:34.000Z"
-  },
-  {
-    "id": "1xvptbi",
-    "title": "I built a Turkish directory of 398 AI agent skills with links to their source repositories",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvptbi/i_built_a_turkish_directory_of_398_ai_agent/",
-    "excerpt": "I’m Efe, the maker of Shazeus. I built a Turkish-language catalogue for people who use coding agents but don’t want to dig through GitHub READMEs just to unders…",
-    "createdAt": "2026-11-14T01:32:29.000Z"
-  },
-  {
-    "id": "1xvouuk",
-    "title": "Gochi – a one-button pet with a big ego. Born on an ESP32 e-paper box, now also on your phone (Trump/Biden/AOC/Putin/Kim/Xi/Babiš/Zeman…-Gochi)",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xvouuk/gochi_a_onebutton_pet_with_a_big_ego_born_on_an/",
-    "excerpt": "Here’s the project, and here’s how I made it. **Gochi started as a little Arduino game and later \"ported\" on ESP32 e-paper box with one button. Now the same gam…",
-    "createdAt": "2026-11-14T00:46:00.000Z"
-  },
-  {
-    "id": "1xvliti",
-    "title": "My wife was feeding her slides to ChatGPT and reading walls of text, so I built her a study app (90s demo)",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xvliti/my_wife_was_feeding_her_slides_to_chatgpt_and/",
-    "excerpt": "**Why it exists** My wife is studying for exams. Her routine was pasting a pile of slides into ChatGPT and reading long answers for an hour. Reading feels like …",
-    "createdAt": "2026-11-13T22:17:54.000Z"
-  },
-  {
-    "id": "1xvk17c",
-    "title": "What I learnt getting my app on the App Store",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 3,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xvk17c/what_i_learnt_getting_my_app_on_the_app_store/",
-    "excerpt": "I'm a newbie, making a simple (so I thought!) app just for my own practice at first as I hope to go on a radio quiz and take part. 1) Where you get the data. It…",
-    "createdAt": "2026-11-13T21:17:37.000Z"
-  },
-  {
-    "id": "1xvk0rx",
-    "title": "Built an digging tool with the discogs API",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xvk0rx/built_an_digging_tool_with_the_discogs_api/",
-    "excerpt": "Hi all, So I’m a DJ and I usually mix vinyl records. That being said, I usually have like 100s of Discogs tabs open for releases I might be interested in. All o…",
-    "createdAt": "2026-11-13T21:17:08.000Z"
   }
 ]
