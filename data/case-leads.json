@@ -1,5 +1,55 @@
 [
   {
+    "id": "1y9qjw2",
+    "title": "Made a free tool that shows what scripts a Shopify store loads and where checkout actually goes",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 0,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y9qjw2/made_a_free_tool_that_shows_what_scripts_a/",
+    "excerpt": "I started this because of how many cyber attacks are going on right now, everywhere, not just on Shopify. It made me wonder how much store owners actually know …",
+    "createdAt": "2026-12-01T01:52:07.000Z"
+  },
+  {
+    "id": "1y9qbvj",
+    "title": "i cloned the ios keyboard pixel perfect in 100% native kotlin and made it extremely customisable.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y9qbvj/i_cloned_the_ios_keyboard_pixel_perfect_in_100/",
+    "excerpt": "Hi everyone, I'd like to showcase something I've been building for quite a while now. Manually coding everything was taking way too long so I had to bring some …",
+    "createdAt": "2026-12-01T01:41:20.000Z"
+  },
+  {
+    "id": "1y9px6b",
+    "title": "Shipped my first paid Chrome extension: one-time $7 instead of another subscription",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y9px6b/shipped_my_first_paid_chrome_extension_onetime_7/",
+    "excerpt": "I got tired of screenshot tools charging $5 per month for something that runs entirely in my browser, so I built PageSnap: full-page screenshots, annotation (ar…",
+    "createdAt": "2026-12-01T01:21:40.000Z"
+  },
+  {
+    "id": "1y9prxx",
+    "title": "After 20+ years in design, I started WeSyn to keep the work behind the work.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y9prxx/after_20_years_in_design_i_started_wesyn_to_keep/",
+    "excerpt": "I've spent over 20 years working in graphic, brand and motion design. The final files tell you what a team made, but they rarely tell you why a direction change…",
+    "createdAt": "2026-12-01T01:14:58.000Z"
+  },
+  {
+    "id": "1y9pro7",
+    "title": "3 years ago I made a GTA radio site for fun. With the community's feedback it's now a full web app with every GTA (including GTA 6)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y9pro7/3_years_ago_i_made_a_gta_radio_site_for_fun_with/",
+    "excerpt": "It started as a simple GTA V radio wheel. With feedback from Reddit it now covers 12 games and 161 stations, all on a shared clock, so every listener hears the …",
+    "createdAt": "2026-12-01T01:14:34.000Z"
+  },
+  {
     "id": "1y8vo5a",
     "title": "I got tired of packing from my Notes app, so we built an app for it",
     "sourceName": "Reddit · r/SideProject",
@@ -1148,55 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvqf4r/i_built_a_site_that_finds_movies_from_a_vague/",
     "excerpt": "Hey ! I’ve been working on a side project called MovieSeekr, a search engine for “that movie where…”. I wanted something more enjoyable than just searching for …",
     "createdAt": "2026-11-14T02:03:21.000Z"
-  },
-  {
-    "id": "1xvqdmz",
-    "title": "I built a 24/7 radio station where everyone hangs out as little pixel characters on a dance floor",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvqdmz/i_built_a_247_radio_station_where_everyone_hangs/",
-    "excerpt": "This started as a way to share my music library with friends and got out of hand. It's a 24/7 radio station, but the page is a pixel art club: you show up as a …",
-    "createdAt": "2026-11-14T02:01:17.000Z"
-  },
-  {
-    "id": "1xvq8e4",
-    "title": "I automated a tool to help my organic social media content grow",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvq8e4/i_automated_a_tool_to_help_my_organic_social/",
-    "excerpt": "A while ago, I wasn't having the best views on my TikTok and Reels business page. So I manually put them in a notion file, listed the video names, retention rat…",
-    "createdAt": "2026-11-14T01:54:11.000Z"
-  },
-  {
-    "id": "1xvq60j",
-    "title": "I built an iPhone app that turns the trips in your camera roll into ready-to-post carousels",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvq60j/i_built_an_iphone_app_that_turns_the_trips_in/",
-    "excerpt": "Hi all. I just launched our first iPhone app, Trip Dump. The problem: after every trip we had hundreds of photos and never posted any of them, because picking p…",
-    "createdAt": "2026-11-14T01:50:42.000Z"
-  },
-  {
-    "id": "1xvq4lp",
-    "title": "I built Owl-L, a free and open-source offline translator for Windows (MIT)",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvq4lp/i_built_owll_a_free_and_opensource_offline/",
-    "excerpt": "Hi all, I'm the developer. Owl-L is a desktop translator that runs completely on your own computer: no account, no telemetry, and your text never leaves your ma…",
-    "createdAt": "2026-11-14T01:48:37.000Z"
-  },
-  {
-    "id": "1xvpzqr",
-    "title": "I built a sprite atlas packer that runs entirely in the browser — OptiSheet",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvpzqr/i_built_a_sprite_atlas_packer_that_runs_entirely/",
-    "excerpt": "I'm a PixiJS developer by day, and I wanted a sprite sheet packer I could open in a browser tab instead of installing a desktop app. So I built OptiSheet: [http…",
-    "createdAt": "2026-11-14T01:41:37.000Z"
   }
 ]
