@@ -1,5 +1,85 @@
 [
   {
+    "id": "1yam44d",
+    "title": "Iron Progression - Android lifting log that tells you what weight to use next session",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yam44d/iron_progression_android_lifting_log_that_tells/",
+    "excerpt": "I got tired of finishing a workout and still not knowing what to put on the bar next time, so I built Iron Progression, an Android lifting log. Logging sets, re…",
+    "createdAt": "2026-12-02T02:03:53.000Z"
+  },
+  {
+    "id": "1yalxk1",
+    "title": "I built an AI Story Studio for hosting paper-free murder mystery parties (no printing, synced live on guests' phones)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yalxk1/i_built_an_ai_story_studio_for_hosting_paperfree/",
+    "excerpt": "Hey r/SideProject! I've been building **Granite House Murder Mystery** ([https://granitemystery.com](https://granitemystery.com)) — a web app for hosting paper-…",
+    "createdAt": "2026-12-02T01:55:23.000Z"
+  },
+  {
+    "id": "1yaluc2",
+    "title": "SamtheCat Mail - an iPhone mail app that locks single emails with Face ID",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yaluc2/samthecat_mail_an_iphone_mail_app_that_locks/",
+    "excerpt": "Hi all, I'm the developer. SamtheCat Mail went live on the App Store yesterday after a couple of months in TestFlight, and I wanted to share it here. I'm a bit …",
+    "createdAt": "2026-12-02T01:50:57.000Z"
+  },
+  {
+    "id": "1yalmbe",
+    "title": "I built a tool for my own web design side hustle. ~600 signups with zero marketing, but only 11 paying users. Where's the leak?",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yalmbe/i_built_a_tool_for_my_own_web_design_side_hustle/",
+    "excerpt": "I sell websites to contractors and small businesses. A big chunk of my time used to go to scrolling Google Maps looking for businesses without a website listed.…",
+    "createdAt": "2026-12-02T01:40:13.000Z"
+  },
+  {
+    "id": "1yajpjc",
+    "title": "A month ago I put my first app on GitHub. Here’s what I added to my open-source film studio in 1.2",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yajpjc/a_month_ago_i_put_my_first_app_on_github_heres/",
+    "excerpt": "I’m a filmmaker. Before October I’d never published anything on GitHub. On October 29 I put up the first version of IV Studio, a desktop app I’ve been building …",
+    "createdAt": "2026-12-02T00:13:23.000Z"
+  },
+  {
+    "id": "1yahnei",
+    "title": "GPT-6 Sol can pass your tests while ignoring AGENTS.md — I built a fix you can A/B",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yahnei/gpt6_sol_can_pass_your_tests_while_ignoring/",
+    "excerpt": "This changes GPT-6 Sol’s behavior. In my controlled test, stock GPT-6 Sol read the repository instructions but ignored mandatory `AGENTS.md` gates. With this re…",
+    "createdAt": "2026-12-01T22:46:36.000Z"
+  },
+  {
+    "id": "1yahltb",
+    "title": "I'm not a developer. Worked a year on building a simple website with Claude. Here's the workflow I ended up with. What am I missing?",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yahltb/im_not_a_developer_worked_a_year_on_building_a/",
+    "excerpt": "I've been reading this sub the whole time I was building. So long-time lurker / first time poster here. A year ago I got obsessed with a TV show (Survivor!) and…",
+    "createdAt": "2026-12-01T22:44:40.000Z"
+  },
+  {
+    "id": "1yah8ec",
+    "title": "Group chat with multiple AI agents using existing subscriptions. Is this just more AI slop? [opensource]",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yah8ec/group_chat_with_multiple_ai_agents_using_existing/",
+    "excerpt": "[https://github.com/aadilchallawala-cloud/diff-chat](https://github.com/aadilchallawala-cloud/diff-chat) I kept copy-pasting answers between Claude and ChatGPT …",
+    "createdAt": "2026-12-01T22:28:58.000Z"
+  },
+  {
     "id": "1y9qjw2",
     "title": "Made a free tool that shows what scripts a Shopify store loads and where checkout actually goes",
     "sourceName": "Reddit · r/SideProject",
@@ -1118,85 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xy542b/how_a_vibecoded_steam_game_sold_100000_copies/",
     "excerpt": "If you missed it: Slotbound is a slot-machine roguelite defense game from a solo dev who says he’d never written code. He built it with AI over about six months…",
     "createdAt": "2026-11-16T23:44:08.000Z"
-  },
-  {
-    "id": "1xy4p74",
-    "title": "I wanted my coding agents to stop working like they were the only ones in the repo",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xy4p74/i_wanted_my_coding_agents_to_stop_working_like/",
-    "excerpt": "**I wanted my coding agents to stop working like they were the only ones in the repo** I've been working on a project called AgentSCM with a few others, and fig…",
-    "createdAt": "2026-11-16T23:26:09.000Z"
-  },
-  {
-    "id": "1xy3mdw",
-    "title": "I'm a software engineer with a decade of experience. I vibe code pretty much all of my side projects. Here are the steps I follow:",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 76,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xy3mdw/im_a_software_engineer_with_a_decade_of/",
-    "excerpt": "**Step #1**: Submit your prompt. **Step #2:** Wait for Claude to finish. **Step #3:** Ask Claude, *\"Are you sure this will work?\" (optional)* **Step #4:** Push …",
-    "createdAt": "2026-11-16T22:40:25.000Z"
-  },
-  {
-    "id": "1xxd1hi",
-    "title": "I got carried away vibe coding a drone racing game with ChatGPT. Now I need people to tell me if it's actually fun.",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xxd1hi/i_got_carried_away_vibe_coding_a_drone_racing/",
-    "excerpt": "A while ago, I started experimenting with building a 3D flying game using ChatGPT. It was supposed to be a relatively simple prototype. Somehow, it turned into …",
-    "createdAt": "2026-11-16T01:49:39.000Z"
-  },
-  {
-    "id": "1xxav96",
-    "title": "Made an Open-Source Racing Simulator",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xxav96/made_an_opensource_racing_simulator/",
-    "excerpt": "Hello, I made an open-source racing simulator using Claude, it's been a blast. What do you guys think?",
-    "createdAt": "2026-11-16T00:05:11.000Z"
-  },
-  {
-    "id": "1xwhonw",
-    "title": "Unreal engine 5.9 - WASM - running in browser",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xwhonw/unreal_engine_59_wasm_running_in_browser/",
-    "excerpt": "Vibe coded with GPT 6 Astra. Quite close to the threejs webgpu version.. * Unreal Engine 5.9 MegaJam Preview, built with C++. * Compiled to WebAssembly; rendere…",
-    "createdAt": "2026-11-15T00:25:49.000Z"
-  },
-  {
-    "id": "1xwea8z",
-    "title": "Play Physically modeled instruments live",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xwea8z/play_physically_modeled_instruments_live/",
-    "excerpt": "Hi Everyone, I made this fun robotic music playing band. The main thing is to showcase the physically modeled acoustic instruments that use 0 clips pure synthet…",
-    "createdAt": "2026-11-14T21:49:36.000Z"
-  },
-  {
-    "id": "1xwdvhf",
-    "title": "I'm a huge fan of Microsoft Flight Sim 2024, but the crash physics always disappointed me. So I had Fable 5.2 and Opus 5.5 make my own flight sim!",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xwdvhf/im_a_huge_fan_of_microsoft_flight_sim_2024_but/",
-    "excerpt": "You can freely download the source code and compile the game here: [https://github.com/Rolandjg/fableflight](https://github.com/Rolandjg/fableflight) The game i…",
-    "createdAt": "2026-11-14T21:31:07.000Z"
-  },
-  {
-    "id": "1xvqf4r",
-    "title": "I built a site that finds movies from a vague description, a quote, or a screenshot",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xvqf4r/i_built_a_site_that_finds_movies_from_a_vague/",
-    "excerpt": "Hey ! I’ve been working on a side project called MovieSeekr, a search engine for “that movie where…”. I wanted something more enjoyable than just searching for …",
-    "createdAt": "2026-11-14T02:03:21.000Z"
   }
 ]
