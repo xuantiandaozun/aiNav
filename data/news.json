@@ -1,5 +1,187 @@
 [
   {
+    "title": "Agent 能不能真正用到机器人上？杭擎智能探索总结",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T18:34:15.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "“真希望谷歌把他们碾碎”：Anthropic、OpenAI的AI限速大戏，大家不买账",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/4HGKwHHAyGsSEBNufvqk?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T15:33:59.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/yHz3ss5dLFha1uGTHLq8?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T14:49:52.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "re:Invent 2026 世界开发者说 EP 02 | 从 AI 助手到 Agent“上岗”，全球开发者玩到哪一步了？",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/video/11xFfeyoXiirD0D3giCX?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T13:42:46.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [
+      "coding"
+    ],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "谷歌向 CNCF 捐赠 Agent Substrate 与 gVisor，为大规模 AI 智能体提供安全保障",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/7KBTOH5BoUymFbTDxA0a?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T13:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "早咖啡 Day 3｜亚马逊云科技 re:Invent 2026，解锁 Agent 时代的数据新底座！",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/klsMrwyNHVb5O8vcFcR3?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T12:54:59.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "Anthropic计划明年初在印度设前沿AI应用实验室",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4096474069746688?f=rss",
+    "publishedAt": "2026-12-03T12:39:41.000Z",
+    "excerpt": "Anthropic当地时间12月3日表示，计划明年年初在印度设立“前沿AI应用实验室”，加强公司与印度政府机构、研究机构及非营利组织的合作。（界面）",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:03.670Z"
+  },
+  {
+    "title": "Rapidus推迟部分尖端芯片量产时间表",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4096454003229961?f=rss",
+    "publishedAt": "2026-12-03T12:15:24.000Z",
+    "excerpt": "日本芯片制造商Rapidus公司周四表示，由于AI进步导致潜在客户寻求技术要求更高的规格，该公司已将一些尖端芯片的计划量产开始时间推迟到2028财年或更晚。（财联社）",
+    "scenes": [
+      "coding"
+    ],
+    "collectedAt": "2026-12-03T13:16:03.670Z"
+  },
+  {
+    "title": "上海：在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局与侵权风险预警",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4096430655784194?f=rss",
+    "publishedAt": "2026-12-03T11:44:45.000Z",
+    "excerpt": "36氪获悉，上海市人民政府办公厅印发《上海市强化跨部门协同管理 推进知识产权全链条高质量发展行动方案》。其中提到，加强知识产权高质量布局。面向上海市现代化产业体系，分类实施知识产权国际竞争力提升项目，在芯片设计制造、创新药研发、通用人工智能等产业链核心环节，开展专利挖掘、全球布局…",
+    "scenes": [
+      "image",
+      "office"
+    ],
+    "collectedAt": "2026-12-03T13:16:03.670Z"
+  },
+  {
+    "title": "启明星辰：公司AI安全业务仍处于早期发展阶段 相关业务产生的收入占营收比例较小",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4096415294326017?f=rss",
+    "publishedAt": "2026-12-03T11:41:02.000Z",
+    "excerpt": "36氪获悉，启明星辰发布股票交易异常波动公告，公司关注到近期市场对人工智能技术发展及其在网络安全领域的应用较为关注，相关话题引发较多讨论。公司积极布局AI安全领域，围绕“AI赋能安全”与“AI应用及智能体安全”两条主线开展产品布局和场景化落地，部分产品已在运营商、金融、能源、政务…",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:03.670Z"
+  },
+  {
+    "title": "使用 Amazon Bedrock AgentCore 优化代理系统提示",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/6JfK06PfhRoV4f28gTcE?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T10:17:14.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "评估人工智能代理：在亚马逊构建代理系统的现实世界经验教训",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/WuuSzKik0LMEvECKwoEo?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T10:16:31.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "独家｜字节Seed首次分享大模型技术思考和路线",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/p/4096279477109254?f=rss",
+    "publishedAt": "2026-12-03T10:15:22.000Z",
+    "excerpt": "文｜邓咏仪 张雨忻 编辑｜张雨忻 今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。 《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一…",
+    "scenes": [
+      "office"
+    ],
+    "collectedAt": "2026-12-03T13:16:03.668Z"
+  },
+  {
+    "title": "从人工智能代理原型到产品：构建AWS DevOps代理的经验教训",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/YrG0wvTCH33V3hASkDkl?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T10:12:10.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "用 AI 编写健康度高的代码，降低 Token 开销",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/XoVAmiWu0bajbztE2pom?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-03T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [
+      "coding"
+    ],
+    "collectedAt": "2026-12-03T13:16:04.786Z"
+  },
+  {
+    "title": "银河通用机器人首席战略官赵于莉：具身智能大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/p/4096227081356040?f=rss",
+    "publishedAt": "2026-12-03T08:37:06.000Z",
+    "excerpt": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会…",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:03.669Z"
+  },
+  {
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/514545.html",
+    "publishedAt": "2026-12-03T06:41:33.000Z",
+    "excerpt": "AI数据行业的游戏规则变了",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:01.332Z"
+  },
+  {
+    "title": "00后对谈：怎么样去黑客松拿奖 | 36氪 2026WISE商业之王大会",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/p/4095959994155777?f=rss",
+    "publishedAt": "2026-12-03T04:32:39.000Z",
+    "excerpt": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有…",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:03.670Z"
+  },
+  {
+    "title": "「天选之炫」华硕天选炫技场-有技就炫，天选上场 | 36氪 2026WISE商业之王大会",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/p/4095021042516488?f=rss",
+    "publishedAt": "2026-12-03T03:43:47.000Z",
+    "excerpt": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有…",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:03.670Z"
+  },
+  {
     "title": "OpenAI与SpaceX合作，旗下模型将登陆Grok Build",
     "sourceName": "36氪",
     "sourceUrl": "https://36kr.com/newsflashes/4095776830980609?f=rss",
@@ -141,6 +323,15 @@
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-02T13:15:41.563Z"
+  },
+  {
+    "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/514522.html",
+    "publishedAt": "2026-12-02T13:14:04.000Z",
+    "excerpt": "人类不在，AI先替老马小播（ber）一会儿～",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:01.332Z"
   },
   {
     "title": "深圳华强：公司AI算力综合服务业务仍处发展初期阶段",
@@ -286,6 +477,15 @@
     "collectedAt": "2026-12-02T13:15:40.188Z"
   },
   {
+    "title": "LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-02T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-02T13:15:41.563Z"
+  },
+  {
     "title": "从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article",
@@ -295,13 +495,13 @@
     "collectedAt": "2026-12-02T13:15:41.563Z"
   },
   {
-    "title": "LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-12-02T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
+    "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/514512.html",
+    "publishedAt": "2026-12-02T09:03:48.000Z",
+    "excerpt": "一次性看懂中国人工智能的全貌",
     "scenes": [],
-    "collectedAt": "2026-12-02T13:15:41.563Z"
+    "collectedAt": "2026-12-03T13:16:01.332Z"
   },
   {
     "title": "千行百业，没有同一个AI | 36氪 2026WISE商业之王大会",
@@ -329,6 +529,15 @@
     "excerpt": "AI 把工具的门槛压到史上最低之后，真正卡住一个人的，变成了另一件事：从「想到」到「收到」中间那道坎——第一笔钱、第一个回头客、第一次有人愿意替你说话。11月27日，WISE2026商业之王大会「了不起的OPC」分会场在北京亦庄举行——议程表上，多数分享者的介绍里没有公司名，只有…",
     "scenes": [],
     "collectedAt": "2026-12-02T13:15:40.189Z"
+  },
+  {
+    "title": "物理AI数据供应迈向规模化，元点科技全球首发Matrix OS 1.0",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/514476.html",
+    "publishedAt": "2026-12-02T06:36:55.000Z",
+    "excerpt": "元点科技（SCALEFORCE）在北京举办“元点物理AI操作系统Matrix OS 1.0发布”主题发布会",
+    "scenes": [],
+    "collectedAt": "2026-12-03T13:16:01.332Z"
   },
   {
     "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -1053,18 +1262,18 @@
     "collectedAt": "2026-11-30T13:14:06.595Z"
   },
   {
-    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-29T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-29T13:10:05.172Z"
   },
   {
-    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-29T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -1405,15 +1614,6 @@
     "collectedAt": "2026-11-27T13:11:42.619Z"
   },
   {
-    "title": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-11-27T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
-    "collectedAt": "2026-11-29T01:10:15.638Z"
-  },
-  {
     "title": "淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm?utm_source=rss&utm_medium=article",
@@ -1421,6 +1621,15 @@
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-27T13:11:43.910Z"
+  },
+  {
+    "title": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-11-27T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-11-29T01:10:15.638Z"
   },
   {
     "title": "DeepSeek APP突然更新账单，网友：要收费了？",
@@ -2053,6 +2262,15 @@
     "collectedAt": "2026-11-24T13:12:38.968Z"
   },
   {
+    "title": "谷歌发现，技术债务会通过“智能体分心”导致编码智能体偏离正轨",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/sFmubmDWkulIOTBLX0Dr?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-11-24T13:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-11-24T13:12:38.968Z"
+  },
+  {
     "title": "小鹏发布图灵世界模型 WorldGPT",
     "sourceName": "36氪",
     "sourceUrl": "https://36kr.com/newsflashes/4083764431776385?f=rss",
@@ -2062,15 +2280,6 @@
       "coding"
     ],
     "collectedAt": "2026-11-24T13:12:37.579Z"
-  },
-  {
-    "title": "谷歌发现，技术债务会通过“智能体分心”导致编码智能体偏离正轨",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/sFmubmDWkulIOTBLX0Dr?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-11-24T13:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
-    "collectedAt": "2026-11-24T13:12:38.968Z"
   },
   {
     "title": "最前线丨联想擎天发布敦煌城市超级智能体，统一多模态交互入口",
@@ -2609,18 +2818,18 @@
     "collectedAt": "2026-11-22T13:09:59.804Z"
   },
   {
-    "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
+    "title": "亚马逊云科技推出 TorchNeuron，可以直接在 AWS Trainium 上运行 PyTorch 模型，无需任何修改",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/721YPdyIZ1D8xz20D22C?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/XhtWUmaolJECUhPX2jzY?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-22T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-22T13:10:01.594Z"
   },
   {
-    "title": "亚马逊云科技推出 TorchNeuron，可以直接在 AWS Trainium 上运行 PyTorch 模型，无需任何修改",
+    "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/XhtWUmaolJECUhPX2jzY?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/721YPdyIZ1D8xz20D22C?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-22T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -2743,6 +2952,15 @@
     "collectedAt": "2026-11-21T13:10:02.091Z"
   },
   {
+    "title": "Entire Git Forge：面向编码智能体重构 Git 协作方式",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/6swrOq5xUXwVqrREwJwc?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-11-21T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-11-21T13:10:02.091Z"
+  },
+  {
     "title": "TaoDesign 的知识工程实践：从设计资产到 Agent 持续进化｜AICon北京",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/vhoobUFbLs2hUlTBA4HZ?utm_source=rss&utm_medium=article",
@@ -2751,15 +2969,6 @@
     "scenes": [
       "image"
     ],
-    "collectedAt": "2026-11-21T13:10:02.091Z"
-  },
-  {
-    "title": "Entire Git Forge：面向编码智能体重构 Git 协作方式",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/6swrOq5xUXwVqrREwJwc?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-11-21T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
     "collectedAt": "2026-11-21T13:10:02.091Z"
   },
   {
@@ -3278,18 +3487,18 @@
     "collectedAt": "2026-11-18T13:11:52.427Z"
   },
   {
-    "title": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
+    "title": "基于昇腾算力的大模型推理加速研究与实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/NbShAFtZqRSsFrsVu6aj?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-18T14:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-18T13:11:52.427Z"
   },
   {
-    "title": "基于昇腾算力的大模型推理加速研究与实践｜AICon北京",
+    "title": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/NbShAFtZqRSsFrsVu6aj?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-18T14:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -3998,18 +4207,18 @@
     "collectedAt": "2026-11-15T01:09:36.650Z"
   },
   {
-    "title": "AI 自动写 PR，模型反而最简单：Inkitt 如何应对 Webhook 重复、CI 失败与合并冲突",
+    "title": "从提效到扩能：AI 驱动小团队的能力突破与组织演进｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/YRXscVHsTh0g6CVCJJ0D?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/eTz8pt2LoALMvzvxj4aa?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-14T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-14T13:09:55.262Z"
   },
   {
-    "title": "从提效到扩能：AI 驱动小团队的能力突破与组织演进｜AICon北京",
+    "title": "AI 自动写 PR，模型反而最简单：Inkitt 如何应对 Webhook 重复、CI 失败与合并冲突",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/eTz8pt2LoALMvzvxj4aa?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/YRXscVHsTh0g6CVCJJ0D?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-14T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -8808,18 +9017,18 @@
     "collectedAt": "2026-10-18T01:25:00.403Z"
   },
   {
-    "title": "The World Is Not a Dataset - Building AI Systems That Continuously Learn from Reality｜QCon上海",
+    "title": "Java 近期新闻：JobRunr 9、OpenXava 8、Quarkus、LangChain4j、JNoSQL、Lathe",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/JMZ6WUx4a4cVqAwhwviU?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/AF1qxLVCRls3R6MdWwBh?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-10-17T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-10-17T13:14:26.312Z"
   },
   {
-    "title": "Java 近期新闻：JobRunr 9、OpenXava 8、Quarkus、LangChain4j、JNoSQL、Lathe",
+    "title": "The World Is Not a Dataset - Building AI Systems That Continuously Learn from Reality｜QCon上海",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/AF1qxLVCRls3R6MdWwBh?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/JMZ6WUx4a4cVqAwhwviU?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-10-17T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -11754,18 +11963,18 @@
     "collectedAt": "2026-09-29T07:59:23.782Z"
   },
   {
-    "title": "谷歌 Kotlin 版 ADK 实现与 Python 版功能对齐，支持端侧 AI",
+    "title": "可控、可测、可进化——B2B跨境支付的 AI 驾驭实践｜QCon上海",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/sQV4EomjPP0J3hM3lyF9?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/UC6jk6tu7fWE5bDO8oQw?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-09-27T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-09-29T07:59:24.422Z"
   },
   {
-    "title": "可控、可测、可进化——B2B跨境支付的 AI 驾驭实践｜QCon上海",
+    "title": "谷歌 Kotlin 版 ADK 实现与 Python 版功能对齐，支持端侧 AI",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/UC6jk6tu7fWE5bDO8oQw?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/sQV4EomjPP0J3hM3lyF9?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-09-27T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
