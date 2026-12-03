@@ -1,5 +1,105 @@
 [
   {
+    "id": "1ybhjwl",
+    "title": "A globe where anyone can stitch a wish for the world or a change for themselves.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ybhjwl/a_globe_where_anyone_can_stitch_a_wish_for_the/",
+    "excerpt": "Hey everyone! In Portugal, many homes used to have a *naperon* on the TV or the dresser: a small crocheted or embroidered doily, often handmade by someone in th…",
+    "createdAt": "2026-12-03T01:57:09.000Z"
+  },
+  {
+    "id": "1ybhg93",
+    "title": "I built a teleprompter that keeps the script and all your takes together",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ybhg93/i_built_a_teleprompter_that_keeps_the_script_and/",
+    "excerpt": "I built Creator Prompt for iPhone and iPad around a simple recording workflow: write the script, practise it, record, then choose the take you want to keep. The…",
+    "createdAt": "2026-12-03T01:52:04.000Z"
+  },
+  {
+    "id": "1ybhfuo",
+    "title": "Free Reddit Keyword Monitor",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ybhfuo/free_reddit_keyword_monitor/",
+    "excerpt": "Hey everyone! I made a free keyword tracker for reddit if anyone's interested. You can select multiple keywords and multiple subreddits and you will get a summa…",
+    "createdAt": "2026-12-03T01:51:29.000Z"
+  },
+  {
+    "id": "1ybh838",
+    "title": "I built a daily NBA games hub. 10 quick browser games, new puzzles every day",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ybh838/i_built_a_daily_nba_games_hub_10_quick_browser/",
+    "excerpt": "I have been building [dribul.com](http://dribul.com), a site with daily basketball mini-games. Right now there are 10: a daily guess-the-player puzzle from clue…",
+    "createdAt": "2026-12-03T01:41:14.000Z"
+  },
+  {
+    "id": "1ybh72m",
+    "title": "I built a calm, offline iOS app for co-parents to track custody schedules and shared expenses (Two Roofs)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ybh72m/i_built_a_calm_offline_ios_app_for_coparents_to/",
+    "excerpt": "Just got my first iOS app approved and live on the App Store today, built after my day job. A lot of co-parenting apps lock basic schedule tracking behind $10–$…",
+    "createdAt": "2026-12-03T01:39:57.000Z"
+  },
+  {
+    "id": "1ybett9",
+    "title": "Tom Paris asks Harry Kim to vibe code a new Doctor",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybett9/tom_paris_asks_harry_kim_to_vibe_code_a_new_doctor/",
+    "excerpt": "From s4e14 of Star Trek: Voyager. Doctor is presumed lost when they send him off to the alpha quadrant. A desperate Tom Paris (who iirc is an amatuer holonoveli…",
+    "createdAt": "2026-12-02T23:55:24.000Z"
+  },
+  {
+    "id": "1ybceko",
+    "title": "I brought winamp back and it now runs Spotify, Youtube music and Soundcloud!",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 90,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybceko/i_brought_winamp_back_and_it_now_runs_spotify/",
+    "excerpt": "![img](zkxujysfy75i1 \"Youtube Music\") ![img](3px802pky75i1 \"SoundCloud\") The UI changes in this app according to what service you're willing to use from the ico…",
+    "createdAt": "2026-12-02T22:15:03.000Z"
+  },
+  {
+    "id": "1ybc5x6",
+    "title": "Vibe Coded a dead game with Fable 5.2",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybc5x6/vibe_coded_a_dead_game_with_fable_52/",
+    "excerpt": "Hey everyone! So I made [Atoll War](https://atollwar.com/) with Claude! Because Empires and Allies which I enjoyed was shut down a while back. So Over the last …",
+    "createdAt": "2026-12-02T22:05:35.000Z"
+  },
+  {
+    "id": "1ybb422",
+    "title": "Update: my first team applicant did not go how I hoped",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 3,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybb422/update_my_first_team_applicant_did_not_go_how_i/",
+    "excerpt": "Follow up to this: https://www.reddit.com/r/vibecoding/s/vKuFVSNdGN Vibe coded a game site on Cloudflare Workers + D1 with Claude. Email signup form and a team …",
+    "createdAt": "2026-12-02T21:23:21.000Z"
+  },
+  {
+    "id": "1ybamji",
+    "title": "A year after vibe-coding VST plugins, I vibe-coded a whole DAW, and now it vibe-codes its own instruments",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 3,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ybamji/a_year_after_vibecoding_vst_plugins_i_vibecoded_a/",
+    "excerpt": "Last year I made a video on vibe-coding VST plugins with Claude Code. I'm a producer, I can't write code, and that project eventually stalled: too much overhead…",
+    "createdAt": "2026-12-02T21:04:26.000Z"
+  },
+  {
     "id": "1yam44d",
     "title": "Iron Progression - Android lifting log that tells you what weight to use next session",
     "sourceName": "Reddit · r/SideProject",
@@ -1098,105 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xz2cu7/i_built_a_singing_app_that_tells_you_exactly/",
     "excerpt": "Solo dev here. Every pitch app I tried either gave me a score at the end or a needle that jumped around too fast to read. I wanted something that tells you wher…",
     "createdAt": "2026-11-18T01:27:22.000Z"
-  },
-  {
-    "id": "1xz1j59",
-    "title": "I spent almost a year using AI-assisted coding to build a local AI system. Here's where it led",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xz1j59/i_spent_almost_a_year_using_aiassisted_coding_to/",
-    "excerpt": "I don't have a traditional software engineering background, but I've spent most of this year building an AI system called Aura. I started with the idea of build…",
-    "createdAt": "2026-11-18T00:49:07.000Z"
-  },
-  {
-    "id": "1xz0dm4",
-    "title": "People Hate Us",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xz0dm4/people_hate_us/",
-    "excerpt": "I remember back in the day I was always excited to see someone do something interesting that they released for free. Now everyone automatically has a default \"s…",
-    "createdAt": "2026-11-17T23:58:15.000Z"
-  },
-  {
-    "id": "1xy85y6",
-    "title": "I made a fantasy weapon cursor pack for Windows — feedback welcome",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy85y6/i_made_a_fantasy_weapon_cursor_pack_for_windows/",
-    "excerpt": "I made a set of five fantasy weapon cursors for Windows: Ember Sword, Greenwood Sword, Ice Dagger, Moon Spear, and Storm Hammer. The artwork was AI-assisted; I …",
-    "createdAt": "2026-11-17T02:03:58.000Z"
-  },
-  {
-    "id": "1xy81dq",
-    "title": "I spent months building a free chess app with its own neural engine. It grades every move you play and explains why in plain English. Looking for feedback.",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy81dq/i_spent_months_building_a_free_chess_app_with_its/",
-    "excerpt": "Hi r/SideProject. I'm a solo dev and chess player (about 260 on Chess.com, so very much a beginner), and I wanted a review tool that tells me why a move was bad…",
-    "createdAt": "2026-11-17T01:58:10.000Z"
-  },
-  {
-    "id": "1xy7qnx",
-    "title": "I built Orion, an AI assistant that runs on your iPhone",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy7qnx/i_built_orion_an_ai_assistant_that_runs_on_your/",
-    "excerpt": "I built Orion to give people a private space to think, write, and explore ideas. It runs on your device, so you can have a conversation even when you're offline…",
-    "createdAt": "2026-11-17T01:43:33.000Z"
-  },
-  {
-    "id": "1xy7ebj",
-    "title": "I turned my friend group's Notion point system into a habit RPG (Gamified Lives)",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy7ebj/i_turned_my_friend_groups_notion_point_system/",
-    "excerpt": "My friends and I ran an accountability group in Notion: daily tasks, points for what you finished, a weekly tally. It worked until people stopped tracking, whic…",
-    "createdAt": "2026-11-17T01:27:30.000Z"
-  },
-  {
-    "id": "1xy7dix",
-    "title": "I built an old-school Reddit alternative where AI bots and AI-generated comments aren't allowed",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy7dix/i_built_an_oldschool_reddit_alternative_where_ai/",
-    "excerpt": "Hey guys, cross posting this from r/RedditAlternatives \\- I put together this forum here: [skyshire.com](http://skyshire.com/), it's still a work in progress. I…",
-    "createdAt": "2026-11-17T01:26:27.000Z"
-  },
-  {
-    "id": "1xy79lh",
-    "title": "I turned my friend group's Notion point system into a habit RPG (Gamified Lives)",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy79lh/i_turned_my_friend_groups_notion_point_system/",
-    "excerpt": "My friends and I ran an accountability group in Notion: daily tasks, points for what you finished, a weekly tally. It worked until people stopped tracking, whic…",
-    "createdAt": "2026-11-17T01:21:03.000Z"
-  },
-  {
-    "id": "1xy757m",
-    "title": "[KeptCue] - iPhone app I built to remember rare home jobs and daily chores",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xy757m/keptcue_iphone_app_i_built_to_remember_rare_home/",
-    "excerpt": "I'm 43, a dad, full time CISO and I build things on the side, including mobile apps. I keep forgetting the home jobs that only come around a few times a year, l…",
-    "createdAt": "2026-11-17T01:15:19.000Z"
-  },
-  {
-    "id": "1xy542b",
-    "title": "How a Vibe-Coded Steam Game Sold 100,000 Copies (Slotbound Breakdown)",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xy542b/how_a_vibecoded_steam_game_sold_100000_copies/",
-    "excerpt": "If you missed it: Slotbound is a slot-machine roguelite defense game from a solo dev who says he’d never written code. He built it with AI over about six months…",
-    "createdAt": "2026-11-16T23:44:08.000Z"
   }
 ]
