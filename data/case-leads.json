@@ -1,5 +1,45 @@
 [
   {
+    "id": "1ycbvtd",
+    "title": "I built an iOS app that blocks your feeds in the morning. It's free until the end of January and I need honest feedback",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ycbvtd/i_built_an_ios_app_that_blocks_your_feeds_in_the/",
+    "excerpt": "Hi! I'm a solo dev from Brazil. I kept losing the first hours of my day scrolling, so I built Mornara: you pick a morning window and it blocks the apps that pul…",
+    "createdAt": "2026-12-04T01:52:52.000Z"
+  },
+  {
+    "id": "1ycboe9",
+    "title": "Aproba — I'm building a SaaS for creative agencies. What would you improve?",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ycboe9/aproba_im_building_a_saas_for_creative_agencies/",
+    "excerpt": "I'm an aspiring founder from Argentina building Aproba, a tool designed to help marketing agencies manage content approvals, client feedback, revisions and addi…",
+    "createdAt": "2026-12-04T01:42:26.000Z"
+  },
+  {
+    "id": "1ycbdhl",
+    "title": "I turned Tokyo travel vlogs into a guide you can explore, with every tip linked to the second it was said",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ycbdhl/i_turned_tokyo_travel_vlogs_into_a_guide_you_can/",
+    "excerpt": ">I love watching travel vlogs before a trip, but the good bits are buried in 20-minute videos. So I built Kaleido: it finds the moments in creators' Tokyo vlogs…",
+    "createdAt": "2026-12-04T01:27:28.000Z"
+  },
+  {
+    "id": "1ycbbw4",
+    "title": "I built a music platform with no ads, no paid discovery, and no exclusive agreements. Now comes the hard part: building a community.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ycbbw4/i_built_a_music_platform_with_no_ads_no_paid/",
+    "excerpt": "Hey everyone! I'm an independent developer from Ohio who loves music and technology. What started as a personal music player has evolved into Sonic, a platform …",
+    "createdAt": "2026-12-04T01:25:22.000Z"
+  },
+  {
     "id": "1ybhjwl",
     "title": "A globe where anyone can stitch a wish for the world or a change for themselves.",
     "sourceName": "Reddit · r/SideProject",
@@ -1158,45 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xz2ul6/i_built_guided_journal_to_cover_my_basic_needs/",
     "excerpt": "Hi! job hunting has been brutal for months. I'm an unemployed Library grad📚. I've been applying to jobs non-stop for months with no luck yet, so while waiting t…",
     "createdAt": "2026-11-18T01:50:56.000Z"
-  },
-  {
-    "id": "1xz2spa",
-    "title": "I was supposed to be doing literally anything else but I made a onewheel game instead",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xz2spa/i_was_supposed_to_be_doing_literally_anything/",
-    "excerpt": "started this as a “can I even do this” thing and it kinda snowballed. it’s a browser game where you ride a one-wheel board around a skatepark, a school, and a d…",
-    "createdAt": "2026-11-18T01:48:29.000Z"
-  },
-  {
-    "id": "1xz2lmh",
-    "title": "We built an AI fitness app because we were tired of switching between calorie trackers and ChatGPT",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xz2lmh/we_built_an_ai_fitness_app_because_we_were_tired/",
-    "excerpt": "Hey everyone! I'm one of three founders working on PRYVO, a fitness and nutrition app we recently launched on iOS. The idea started with a simple observation. P…",
-    "createdAt": "2026-11-18T01:38:58.000Z"
-  },
-  {
-    "id": "1xz2e35",
-    "title": "Vibecoding a first-person rollerblade racer in Godot, Trackmania x Mirror’s Edge vibes. Does this look worth pursuing?",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xz2e35/vibecoding_a_firstperson_rollerblade_racer_in/",
-    "excerpt": "Hey everyone! I’m vibecoding my own game: some kind of Trackmania meets Mirror’s Edge, but on rollerblades. Yeah, something silly like that 😄 It’s made in Godot…",
-    "createdAt": "2026-11-18T01:29:02.000Z"
-  },
-  {
-    "id": "1xz2cu7",
-    "title": "I built a singing app that tells you exactly where you go off pitch",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xz2cu7/i_built_a_singing_app_that_tells_you_exactly/",
-    "excerpt": "Solo dev here. Every pitch app I tried either gave me a score at the end or a needle that jumped around too fast to read. I wanted something that tells you wher…",
-    "createdAt": "2026-11-18T01:27:22.000Z"
   }
 ]
