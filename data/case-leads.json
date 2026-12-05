@@ -1,5 +1,85 @@
 [
   {
+    "id": "1yd5vhn",
+    "title": "Musikat - a self-hosted web app that adds any song to your Navidrome music server",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yd5vhn/musikat_a_selfhosted_web_app_that_adds_any_song/",
+    "excerpt": "I run Navidrome for my own music, and adding songs to it was always a chore: find the track, download it, fix the tags, find cover art, copy it into the right f…",
+    "createdAt": "2026-12-05T02:02:40.000Z"
+  },
+  {
+    "id": "1yd5uzf",
+    "title": "Made a little extension that explains stuff in YouTube videos as you watch",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yd5uzf/made_a_little_extension_that_explains_stuff_in/",
+    "excerpt": "I watch a lot of long podcasts and lectures, and I kept pausing to google things. So I built PodLens. It pops up a small card on the video right when something …",
+    "createdAt": "2026-12-05T02:01:57.000Z"
+  },
+  {
+    "id": "1yd5pva",
+    "title": "I’m 15 and I’ve just launched my own trading signals website – looking for honest feedback",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yd5pva/im_15_and_ive_just_launched_my_own_trading/",
+    "excerpt": "I’ve been interested in trading for around 2 years and recently decided to turn that interest into a project of my own. I’ve spent time building a website calle…",
+    "createdAt": "2026-12-05T01:54:48.000Z"
+  },
+  {
+    "id": "1yd5pm0",
+    "title": "LOVEHATEBOT — I gave AI a body and the internet a crosshair",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yd5pm0/lovehatebot_i_gave_ai_a_body_and_the_internet_a/",
+    "excerpt": "AI is apparently coming for our jobs. I decided it could at least show up in person. I made LOVEHATEBOT: a browser experiment with one robot made of three milli…",
+    "createdAt": "2026-12-05T01:54:26.000Z"
+  },
+  {
+    "id": "1yd5ldw",
+    "title": "I built an end-to-end encrypted messaging app because I wanted more privacy. Looking for honest feedback!",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yd5ldw/i_built_an_endtoend_encrypted_messaging_app/",
+    "excerpt": "Hey Konnichiwa 👋 I’m an indie developer based in Japan, and I recently built and launched a messaging app called **CALL**. Here in Japan, almost everyone uses L…",
+    "createdAt": "2026-12-05T01:48:16.000Z"
+  },
+  {
+    "id": "1yd5hiw",
+    "title": "I open-sourced /visualize because reading is officially dead 💀",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yd5hiw/i_opensourced_visualize_because_reading_is/",
+    "excerpt": "\\[https://github.com/Aaryan1524/Visualize\\](https://github.com/Aaryan1524/Visualize) One slash command turns any complex topic (jet engines, GPUs, physics, code…",
+    "createdAt": "2026-12-05T01:42:45.000Z"
+  },
+  {
+    "id": "1yd4glq",
+    "title": "4 months of vibecoding an MMO and I'm giving myself 2 more months",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yd4glq/4_months_of_vibecoding_an_mmo_and_im_giving/",
+    "excerpt": "Last month I accidentally went viral in this forum for giving up on my MMO after 3 months of working on it. I shared the history of the project, my numbers from…",
+    "createdAt": "2026-12-05T00:50:46.000Z"
+  },
+  {
+    "id": "1yd1822",
+    "title": "I rebuilt one of those 2005 Windows Media Player skins as a real device",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yd1822/i_rebuilt_one_of_those_2005_windows_media_player/",
+    "excerpt": "Remember those weird alien-head Windows Media Player skins? I always loved them, so I turned one into actual hardware. * Modeled and 3D printed the shell, then …",
+    "createdAt": "2026-12-04T22:23:43.000Z"
+  },
+  {
     "id": "1ycbvtd",
     "title": "I built an iOS app that blocks your feeds in the morning. It's free until the end of January and I need honest feedback",
     "sourceName": "Reddit · r/SideProject",
@@ -1118,85 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzx5gx/i_built_an_anime_trivia_game_but_scaling_the/",
     "excerpt": "Hey everyone! My friend and I recently launched Anime Ascent, a free daily anime trivia game inspired by Krillion. Players answer 7 anime-related questions dail…",
     "createdAt": "2026-11-19T01:45:01.000Z"
-  },
-  {
-    "id": "1xzx3zb",
-    "title": "One month after launching my peptide vendor comparison site: what I built from your feedback",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzx3zb/one_month_after_launching_my_peptide_vendor/",
-    "excerpt": "A month ago I posted my side project here, a site for checking research and comparing peptide vendors (\\[original post\\](https://www.reddit.com/r/SideProject/co…",
-    "createdAt": "2026-11-19T01:42:58.000Z"
-  },
-  {
-    "id": "1xzx3od",
-    "title": "$50 a month to find viral and trending content?! I built a free service instead",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzx3od/50_a_month_to_find_viral_and_trending_content_i/",
-    "excerpt": "This is a true story - my girlfriend decided to quit her full-time job and pursue her dream of becoming an influencer because her best friends are now making ov…",
-    "createdAt": "2026-11-19T01:42:31.000Z"
-  },
-  {
-    "id": "1xzx1r3",
-    "title": "I built a free quote generator for freelancers: PDF in 2 minutes, no sign-up, nothing leaves your browser",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzx1r3/i_built_a_free_quote_generator_for_freelancers/",
-    "excerpt": "Hi! I kept seeing freelancers lose time building quotes in Word or Excel, so I built QuickQuote. \\- Free, no account: everything runs in your browser and nothin…",
-    "createdAt": "2026-11-19T01:39:57.000Z"
-  },
-  {
-    "id": "1xzwwb9",
-    "title": "I built feemates, a marketplace where people can split the cost of their favorite apps",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzwwb9/i_built_feemates_a_marketplace_where_people_can/",
-    "excerpt": "Hey everyone! I’m Ricardo, the creator of feemates. I built it to make it easier to find people to split subscription costs with when the plan allows sharing. Y…",
-    "createdAt": "2026-11-19T01:32:23.000Z"
-  },
-  {
-    "id": "1xzv3e6",
-    "title": "Building Personalised Skills: An Agentic AI Dashboard to Monitor the Market",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xzv3e6/building_personalised_skills_an_agentic_ai/",
-    "excerpt": "So I built Stockwatcher, a skill that turns your chat into the interface. You install it as a plugin in Codex, Claude Code, OpenClaw or any other harness that s…",
-    "createdAt": "2026-11-19T00:06:57.000Z"
-  },
-  {
-    "id": "1xzsxgn",
-    "title": "I’ve vibe coded 5 apps this year. Only one has paying users and the code isn’t the difference",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 11,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1xzsxgn/ive_vibe_coded_5_apps_this_year_only_one_has/",
-    "excerpt": "Quick context, I'm not a dev. Everything below was built with Claude and Cursor, mostly at night after work App 1 was a habit tracker. Took a weekend, looked gr…",
-    "createdAt": "2026-11-18T22:32:39.000Z"
-  },
-  {
-    "id": "1xz2vwt",
-    "title": "Side project for music lovers",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xz2vwt/side_project_for_music_lovers/",
-    "excerpt": "Hey guys. For the last couple of years I’ve been making playlists for whichever era I’m in in my life or wherever I’m at in the world, but I haven’t really foun…",
-    "createdAt": "2026-11-18T01:52:42.000Z"
-  },
-  {
-    "id": "1xz2ul6",
-    "title": "I built guided journal to cover my basic needs while job hunting :)",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xz2ul6/i_built_guided_journal_to_cover_my_basic_needs/",
-    "excerpt": "Hi! job hunting has been brutal for months. I'm an unemployed Library grad📚. I've been applying to jobs non-stop for months with no luck yet, so while waiting t…",
-    "createdAt": "2026-11-18T01:50:56.000Z"
   }
 ]
