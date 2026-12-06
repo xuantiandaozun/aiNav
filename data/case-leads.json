@@ -1,5 +1,115 @@
 [
   {
+    "id": "1ydydq4",
+    "title": "I made a free daily luck card site. Can you try it and give me honest feedback?",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ydydq4/i_made_a_free_daily_luck_card_site_can_you_try_it/",
+    "excerpt": "Hey everyone! I've been working on a small side project called **Today's Luck** (todaysluck.app) and I'd really love some honest feedback before I keep building…",
+    "createdAt": "2026-12-06T02:04:28.000Z"
+  },
+  {
+    "id": "1ydy6iv",
+    "title": "I built Wixtrix: Watch live Wikipedia edits happen in real time like the Matrix",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ydy6iv/i_built_wixtrix_watch_live_wikipedia_edits_happen/",
+    "excerpt": "Ever wanted to watch the internet's biggest encyclopedia being updated in real time like the *Matrix* digital rain? [**Wixtrix**](https://wiktrix.chol.dev) stre…",
+    "createdAt": "2026-12-06T01:54:07.000Z"
+  },
+  {
+    "id": "1ydy5q2",
+    "title": "I built Wixtrix: Watch live Wikipedia edits happen in real time like the Matrix",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ydy5q2/i_built_wixtrix_watch_live_wikipedia_edits_happen/",
+    "excerpt": "Ever wanted to watch the internet's biggest encyclopedia being updated in real time like the *Matrix* digital rain? [**Wixtrix**](https://wiktrix.chol.dev) stre…",
+    "createdAt": "2026-12-06T01:52:52.000Z"
+  },
+  {
+    "id": "1ydy55h",
+    "title": "Photo Extractor - pull sharp, full-res photos out of any iPhone video",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ydy55h/photo_extractor_pull_sharp_fullres_photos_out_of/",
+    "excerpt": "I film my kid and my wife a lot, and the moments I actually want to keep (a big laugh, everyone looking at the camera for once) end up in the middle of a video.…",
+    "createdAt": "2026-12-06T01:52:03.000Z"
+  },
+  {
+    "id": "1ydy3cd",
+    "title": "What's the coolest game you can make with a single 1,000 character prompt? I made a site to find out!",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ydy3cd/whats_the_coolest_game_you_can_make_with_a_single/",
+    "excerpt": "I made LittleJS Genie to test how far one prompt can go with my game engine, LittleJS. No back and forth, no fixing it yourself: you write one wish of up to 1,0…",
+    "createdAt": "2026-12-06T01:49:25.000Z"
+  },
+  {
+    "id": "1ydxw3f",
+    "title": "I built a tool that spots when a 3D character drifts from its reference sheet",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ydxw3f/i_built_a_tool_that_spots_when_a_3d_character/",
+    "excerpt": "A model can look fine from the front and still be way off in profile. I built a Blender workflow that compares front, side, and back silhouettes against the ref…",
+    "createdAt": "2026-12-06T01:38:34.000Z"
+  },
+  {
+    "id": "1ydxts4",
+    "title": "I missed ProShow Producer on my M3 MacBook Pro, so I built a fast local photo-to-video app (Mac & Windows)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ydxts4/i_missed_proshow_producer_on_my_m3_macbook_pro_so/",
+    "excerpt": "My day job is multimedia and software work in the public sector. Every so often, an officer drops a folder of event photos on my desk and needs a polished monta…",
+    "createdAt": "2026-12-06T01:35:09.000Z"
+  },
+  {
+    "id": "1ydvx7f",
+    "title": "Vibecoded my game with Claude I asked for no mistakes but mistakes were made... fixed them later.",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ydvx7f/vibecoded_my_game_with_claude_i_asked_for_no/",
+    "excerpt": "That's it, the video sums it up... Made with Claude Opus 5.5, Gemini, NanoBanana and a lot of iterations... This is like... 3weeks of work (and playing). So... …",
+    "createdAt": "2026-12-06T00:00:52.000Z"
+  },
+  {
+    "id": "1ydvcto",
+    "title": "Contract Auto Trader",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 2,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ydvcto/contract_auto_trader/",
+    "excerpt": "Just made this Kalshi auto trader. API is free with an account. It scans all markets & buys contracts that lean towards a win. I can set aggression, markets to …",
+    "createdAt": "2026-12-05T23:33:41.000Z"
+  },
+  {
+    "id": "1ydv8ef",
+    "title": "Kalshi Killer - Auto Contract Trading",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ydv8ef/kalshi_killer_auto_contract_trading/",
+    "excerpt": "Just made this Kalshi auto trader. API is free with an account. It scans all markets & buys contracts that lean towards a win. I can set aggression, markets to …",
+    "createdAt": "2026-12-05T23:27:30.000Z"
+  },
+  {
+    "id": "1ydtail",
+    "title": "I made a free tool so your AI can rewrite your app in Rust without breaking anything",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 5,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1ydtail/i_made_a_free_tool_so_your_ai_can_rewrite_your/",
+    "excerpt": "[https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) Rust makes apps faster, and your AI can already rewrite code in Rust.…",
+    "createdAt": "2026-12-05T21:55:13.000Z"
+  },
+  {
     "id": "1yd5vhn",
     "title": "Musikat - a self-hosted web app that adds any song to your Navidrome music server",
     "sourceName": "Reddit · r/SideProject",
@@ -1088,115 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y1ko31/7_levels_of_ai_game_dev_from_one_prompt_to_200000/",
     "excerpt": "I spend way too much time scrolling AI game posts here and on X, and I started noticing they could all be put into certain buckets. So I ranked them, based off …",
     "createdAt": "2026-11-21T01:31:46.000Z"
-  },
-  {
-    "id": "1y1hzo3",
-    "title": "I built an aircraft builder and flight simulation for me, myself and Ai",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 2,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y1hzo3/i_built_an_aircraft_builder_and_flight_simulation/",
-    "excerpt": "The sim runs on the Unity engine and was built by opus 5.5 on a $20 plan. You, or a Claude or Codex ai assistant via the connector, can build aircraft from thou…",
-    "createdAt": "2026-11-20T23:23:37.000Z"
-  },
-  {
-    "id": "1y0r9uw",
-    "title": "My accountability app got 10 users. 6 of them were completely alone, which kind of defeats the point",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y0r9uw/my_accountability_app_got_10_users_6_of_them_were/",
-    "excerpt": "I built Weightlss: small pods of up to 4 people who see each other check in every day for weight loss. The whole idea is that someone notices when you skip. I f…",
-    "createdAt": "2026-11-20T01:56:46.000Z"
-  },
-  {
-    "id": "1y0r5uz",
-    "title": "Pley - a fast, modern media server",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y0r5uz/pley_a_fast_modern_media_server/",
-    "excerpt": "Hi! A few weeks ago a certain yellow media server company released a terrible app update that made it almost impossible to watch anything. After complaining on …",
-    "createdAt": "2026-11-20T01:51:08.000Z"
-  },
-  {
-    "id": "1y0r3rk",
-    "title": "I built a site where 354 historical figures can be your boss: they interview you, write a brief, assign tasks and review your work",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y0r3rk/i_built_a_site_where_354_historical_figures_can/",
-    "excerpt": "Hi r/SideProject, solo dev here. I built Find a Boss: https://boss.vcorp.ai/?utm_source=reddit&utm_medium=forum&utm_campaign=launch **What it does** You tell a …",
-    "createdAt": "2026-11-20T01:48:21.000Z"
-  },
-  {
-    "id": "1y0quc2",
-    "title": "I made a browser kung fu game inspired by HK cinema: 40 levels, combos, no health bar",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y0quc2/i_made_a_browser_kung_fu_game_inspired_by_hk/",
-    "excerpt": "Free to play - desktop for best experience! Mobile is supported! [https://ascend8.vercel.app/?utm\\_source=reddit&utm\\_medium=social&utm\\_campaign=launch&utm\\_co…",
-    "createdAt": "2026-11-20T01:35:08.000Z"
-  },
-  {
-    "id": "1y0qjpn",
-    "title": "How I use my vibe coded app for real work",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y0qjpn/how_i_use_my_vibe_coded_app_for_real_work/",
-    "excerpt": "I've been working as a civil engineer for about 10 years. Earlier this year, I majorly got into agents. Since then, I've been building this app piece by piece. …",
-    "createdAt": "2026-11-20T01:20:39.000Z"
-  },
-  {
-    "id": "1y0pmra",
-    "title": "I built an app that turns PDFs, articles, and even photos into natural-sounding audio. Giving away 2 months of Premium for free",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y0pmra/i_built_an_app_that_turns_pdfs_articles_and_even/",
-    "excerpt": "I'm excited to share a project I've been working on for the past few months! It's called Frateca, a text-to-speech app that turns almost any text into high-qual…",
-    "createdAt": "2026-11-20T00:36:56.000Z"
-  },
-  {
-    "id": "1y0nxa6",
-    "title": "Vibe coding is the future",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 11,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y0nxa6/vibe_coding_is_the_future/",
-    "excerpt": "![img](ysbwbgwyjn2i1 \"with apologies to pixar\")",
-    "createdAt": "2026-11-19T23:19:01.000Z"
-  },
-  {
-    "id": "1y0n4fs",
-    "title": "7 ideas for Hero sections",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y0n4fs/7_ideas_for_hero_sections/",
-    "excerpt": "I'm prototyping a lot for my component library and really like to find different ways deliver the first message that people see. Here's 7 unpolished concepts th…",
-    "createdAt": "2026-11-19T22:42:53.000Z"
-  },
-  {
-    "id": "1xzxavb",
-    "title": "I built a private second brain that works across ChatGPT, Claude, and Perplexity — what would make you trust it?",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzxavb/i_built_a_private_second_brain_that_works_across/",
-    "excerpt": "I’m the founder of Selah, and I’ve been building the personal AI assistant I wanted for myself: one memory layer you can inspect and correct, instead of rebuild…",
-    "createdAt": "2026-11-19T01:52:05.000Z"
-  },
-  {
-    "id": "1xzx5gx",
-    "title": "I built an anime trivia game, but scaling the answer database is becoming my biggest challenge. How would you approach this?",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1xzx5gx/i_built_an_anime_trivia_game_but_scaling_the/",
-    "excerpt": "Hey everyone! My friend and I recently launched Anime Ascent, a free daily anime trivia game inspired by Krillion. Players answer 7 anime-related questions dail…",
-    "createdAt": "2026-11-19T01:45:01.000Z"
   }
 ]
