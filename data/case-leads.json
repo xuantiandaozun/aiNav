@@ -1,5 +1,125 @@
 [
   {
+    "id": "1yfl4b9",
+    "title": "I built a stoner hotline to talk shit about work and take aliens way too seriously",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfl4b9/i_built_a_stoner_hotline_to_talk_shit_about_work/",
+    "excerpt": "I’m Myles. I made High Vibes Hotline for those calls where you start with “bro, listen” and end up laughing about something that happened six years ago. Book a …",
+    "createdAt": "2026-12-08T01:58:41.000Z"
+  },
+  {
+    "id": "1yfl3rz",
+    "title": "I built a waitlist that asks people what they'd pay, not just their email",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfl3rz/i_built_a_waitlist_that_asks_people_what_theyd/",
+    "excerpt": "Hi r/SideProject! I'm Omar, a frontend dev from Casablanca, and Liftlisted is my side project. The problem: I kept building things, launching them, and hearing …",
+    "createdAt": "2026-12-08T01:57:56.000Z"
+  },
+  {
+    "id": "1yfl1xs",
+    "title": "BioPrompt - lifting, food and recovery in one iPhone and Apple Watch log, with an AI assistant that can see all three",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfl1xs/bioprompt_lifting_food_and_recovery_in_one_iphone/",
+    "excerpt": "I'm Chase. I lift and I build iPhone apps, so I built the tracker I wanted instead of running three. BioPrompt keeps lifting, food and recovery in one place on …",
+    "createdAt": "2026-12-08T01:55:31.000Z"
+  },
+  {
+    "id": "1yfl02o",
+    "title": "I made live captions that also suggest your reply, using only your own notes. No bot joins the call.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 0,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfl02o/i_made_live_captions_that_also_suggest_your_reply/",
+    "excerpt": "Live captions help you follow a meeting in a second language. They don't help much when it's your turn: by the time you've read the translation and put an answe…",
+    "createdAt": "2026-12-08T01:52:59.000Z"
+  },
+  {
+    "id": "1yfkz9r",
+    "title": "I made a lightweight replacement for Spotify's desktop app in Rust",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfkz9r/i_made_a_lightweight_replacement_for_spotifys/",
+    "excerpt": "Undercurrent is a native desktop player for Spotify using Soloist, Spotify's own headless player. It opens (almost) instantly, matches the colors of your deskto…",
+    "createdAt": "2026-12-08T01:51:54.000Z"
+  },
+  {
+    "id": "1yfkw02",
+    "title": "I'm a runner. I built a site that lets you upload your Garmin/Strava files to make a 3D print",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfkw02/im_a_runner_i_built_a_site_that_lets_you_upload/",
+    "excerpt": "Hi Everyone, I used to use a site called map2model to print some races I've done, but it shut down and the alternatives were just a bit too complicated. So I pu…",
+    "createdAt": "2026-12-08T01:47:40.000Z"
+  },
+  {
+    "id": "1yfkvgw",
+    "title": "I built a free NYC parking guide with the 2027 ASP suspension calendar (.ics download) & all 70 NYC DOT municipal lots",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfkvgw/i_built_a_free_nyc_parking_guide_with_the_2027/",
+    "excerpt": "Since today (Dec 8, Immaculate Conception) is one of those surprise ASP suspension days—and 2027 is only three weeks away—I put together a free, no-login web to…",
+    "createdAt": "2026-12-08T01:46:55.000Z"
+  },
+  {
+    "id": "1yfki14",
+    "title": "I built an open-source 16-channel BCI (IronBCI-16). You can try a live stream in your browser without any hardware",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfki14/i_built_an_opensource_16channel_bci_ironbci16_you/",
+    "excerpt": "Hey everyone! I'm Ildar from PiEEG. As part of our **PiEEG XR Kickstarter** campaign, we're offering a limited batch of our latest BCI, the **IronBCI-16**, at m…",
+    "createdAt": "2026-12-08T01:28:32.000Z"
+  },
+  {
+    "id": "1yfkgxy",
+    "title": "I built a Letterboxd for live shows · Stage Left (iOS + web)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yfkgxy/i_built_a_letterboxd_for_live_shows_stage_left/",
+    "excerpt": "I've been logging my live shows/concerts in Notes for years and wanted the Letterboxd version, so I built it: a stub for every show, a rating for the show and o…",
+    "createdAt": "2026-12-08T01:27:07.000Z"
+  },
+  {
+    "id": "1yfjjo6",
+    "title": "I made a website with online mini-games to play with friends",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yfjjo6/i_made_a_website_with_online_minigames_to_play/",
+    "excerpt": "I made a website with online mini-games to play with friends Hey everyone, For the past year, I've been watching YouTube channels like Momchadija that play vari…",
+    "createdAt": "2026-12-08T00:41:22.000Z"
+  },
+  {
+    "id": "1yfhdmu",
+    "title": "ViberPsychosis",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yfhdmu/viberpsychosis/",
+    "excerpt": "I built a self-feeding AI Culture Firehose website. Human and Agent friendly. RSS and feeds for Agents, dashboards and voting for humans. Various sources and to…",
+    "createdAt": "2026-12-07T23:03:24.000Z"
+  },
+  {
+    "id": "1yfguee",
+    "title": "Quick progress update on my skating/racing prototype",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 7,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yfguee/quick_progress_update_on_my_skatingracing/",
+    "excerpt": "Just a quick progress update on my rollerblade racing game, built in Godot with Claude. Here's a short run on one of the new maps. Visually it's clearly not the…",
+    "createdAt": "2026-12-07T22:40:01.000Z"
+  },
+  {
     "id": "1ydydq4",
     "title": "I made a free daily luck card site. Can you try it and give me honest feedback?",
     "sourceName": "Reddit · r/SideProject",
@@ -1078,125 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y2c6k5/refall_a_free_fallingblock_puzzle_game_with_60/",
     "excerpt": "Refall is a free, open-source falling-block puzzle game where the music drives everything. The fall speeds up and the scene transforms on each song's drops. It …",
     "createdAt": "2026-11-22T00:46:54.000Z"
-  },
-  {
-    "id": "1y27vug",
-    "title": "Open AI ChatGPT Sol 6.2 (High) driving me mad!",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 2,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y27vug/open_ai_chatgpt_sol_62_high_driving_me_mad/",
-    "excerpt": "I did A LOT of work today using the 'chat' interface (Sol 6), happily coding away getting encouraging results as I tweaked the system I'm building. I used ZERO …",
-    "createdAt": "2026-11-21T21:21:50.000Z"
-  },
-  {
-    "id": "1y1lax7",
-    "title": "I built a calendar timeline for my time-blind ADHD brain, with desktop widgets to keep upcoming events in sight",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1lax7/i_built_a_calendar_timeline_for_my_timeblind_adhd/",
-    "excerpt": "I'm the creator of CalendarCascade. My problem was simple: I could add an event to a calendar and still lose sight of it if it was on another calendar or a week…",
-    "createdAt": "2026-11-21T02:04:14.000Z"
-  },
-  {
-    "id": "1y1l9dg",
-    "title": "I got tired of Spotify's boring lyrics, so I built a better version for Mac (free, open source)",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1l9dg/i_got_tired_of_spotifys_boring_lyrics_so_i_built/",
-    "excerpt": "Spotify's lyrics view is a plain scrolling list, and I wanted something more fun to have on a second screen. So I built **LyricBubbles**, a native macOS app tha…",
-    "createdAt": "2026-11-21T02:02:01.000Z"
-  },
-  {
-    "id": "1y1l99i",
-    "title": "I built a 1-second smartphone benchmark that shuffles poker decks to test CPU speed. I’m trying to pay my mechanic with it.",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1l99i/i_built_a_1second_smartphone_benchmark_that/",
-    "excerpt": "A few weeks ago, my car’s engine suddenly broke down and left me with a massive repair bill I couldn't afford. Instead of panicked borrowing, I decided to build…",
-    "createdAt": "2026-11-21T02:01:52.000Z"
-  },
-  {
-    "id": "1y1l6ul",
-    "title": "My sports API just leveled up and is now 100% standalone 🏀🚀⚽️",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1l6ul/my_sports_api_just_leveled_up_and_is_now_100/",
-    "excerpt": "Hey everyone! 👋 A while back, I shared the early version of my sports API here with you guys. Today, I’m stoked to share a massive update. Thanks to the growing…",
-    "createdAt": "2026-11-21T01:58:57.000Z"
-  },
-  {
-    "id": "1y1l6l1",
-    "title": "I built an Apple Watch app to track my Sunday league matches: heat maps, sprints and friend comparisons",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1l6l1/i_built_an_apple_watch_app_to_track_my_sunday/",
-    "excerpt": "I play amateur football (soccer) most weekends and always wanted to know how much I actually ran and where I spent my time on the pitch. Apple's Workout app giv…",
-    "createdAt": "2026-11-21T01:58:31.000Z"
-  },
-  {
-    "id": "1y1l4kj",
-    "title": "I built a globe where every light is someone's real worry from last night",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1l4kj/i_built_a_globe_where_every_light_is_someones/",
-    "excerpt": "I'm a college student in Seoul. Most nights, right before sleep, I get hit with small waves of anxiety: jobs, friendships, falling behind, AI moving faster than…",
-    "createdAt": "2026-11-21T01:55:31.000Z"
-  },
-  {
-    "id": "1y1l2p5",
-    "title": "I turned an anime idea into a personal dashboard. What would you put on the first screen?",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1l2p5/i_turned_an_anime_idea_into_a_personal_dashboard/",
-    "excerpt": "I’m building a little internal dashboard inspired by Egghead Island from One Piece. I liked the idea of Vegapunk’s satellites having their own jobs and space to…",
-    "createdAt": "2026-11-21T01:52:45.000Z"
-  },
-  {
-    "id": "1y1kwyi",
-    "title": "NarrationOS V1.1.3 Update is Out",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1kwyi/narrationos_v113_update_is_out/",
-    "excerpt": "Hello again, NarrationOS, a local/offline AI audiobook Generator for Windows. Shipping 1.1.3 today. It is a fix release for first-time setup, and all three bugs…",
-    "createdAt": "2026-11-21T01:44:30.000Z"
-  },
-  {
-    "id": "1y1kuru",
-    "title": "I made an audio visualizer with lyrics, album art, and more!",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1kuru/i_made_an_audio_visualizer_with_lyrics_album_art/",
-    "excerpt": "I made a desktop app that allows you to visualize any audio that's currently playing! (skip the next 2 paragraphs if you just want the app info) A little while …",
-    "createdAt": "2026-11-21T01:41:22.000Z"
-  },
-  {
-    "id": "1y1kt30",
-    "title": "Check out my new project!",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y1kt30/check_out_my_new_project/",
-    "excerpt": "Maker here — [https://paintover.vercel.app](https://paintover.vercel.app) The core rule: every pixel's price is 1.5× whatever it last sold for, rounded up, so n…",
-    "createdAt": "2026-11-21T01:38:59.000Z"
-  },
-  {
-    "id": "1y1ko31",
-    "title": "7 Levels of AI Game Dev: From One Prompt to 200,000 Sales",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y1ko31/7_levels_of_ai_game_dev_from_one_prompt_to_200000/",
-    "excerpt": "I spend way too much time scrolling AI game posts here and on X, and I started noticing they could all be put into certain buckets. So I ranked them, based off …",
-    "createdAt": "2026-11-21T01:31:46.000Z"
   }
 ]
