@@ -1,5 +1,25 @@
 [
   {
+    "id": "1ygenid",
+    "title": "I was tired of using multiple (and expensive) apps for tracking workouts and nutrition, so I built a free fitness app with workout logging, meal scanning and an AI coach. Would love your feedback",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ygenid/i_was_tired_of_using_multiple_and_expensive_apps/",
+    "excerpt": "Hi! I built Yosano because I was tired of using separate and expensive apps for workouts, meals and getting advice. What it does: * Log sets and reps * Scan a m…",
+    "createdAt": "2026-12-09T02:03:16.000Z"
+  },
+  {
+    "id": "1yge01n",
+    "title": "I built a fictional company for designers to practice in. Looking for 10 testers.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yge01n/i_built_a_fictional_company_for_designers_to/",
+    "excerpt": "I'm a designer. When you're between jobs or just starting out, there's nothing real to practice on, and \"so, what have you been working on lately?\" becomes a ha…",
+    "createdAt": "2026-12-09T01:28:59.000Z"
+  },
+  {
     "id": "1yfl4b9",
     "title": "I built a stoner hotline to talk shit about work and take aliens way too seriously",
     "sourceName": "Reddit · r/SideProject",
@@ -1178,25 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2cunr/i_built_hepta_a_daily_puzzle_app_for_ios_7/",
     "excerpt": "Hi r/SideProject! I'm a DevOps engineer by day, and I just shipped my first iOS app. What it is: every day everyone gets the same 7 short logic puzzles, one fro…",
     "createdAt": "2026-11-22T01:20:24.000Z"
-  },
-  {
-    "id": "1y2cqg5",
-    "title": "Built a property underwriting tool that tells you what you can actually afford to pay",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2cqg5/built_a_property_underwriting_tool_that_tells_you/",
-    "excerpt": "I've been building **PropertyIQ** as a side project and it's finally reached the point where I'm comfortable letting more people use it. Interestingly, it start…",
-    "createdAt": "2026-11-22T01:14:29.000Z"
-  },
-  {
-    "id": "1y2c6k5",
-    "title": "Refall, a free falling-block puzzle game with 60+ music-driven universes",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y2c6k5/refall_a_free_fallingblock_puzzle_game_with_60/",
-    "excerpt": "Refall is a free, open-source falling-block puzzle game where the music drives everything. The fall speeds up and the scene transforms on each song's drops. It …",
-    "createdAt": "2026-11-22T00:46:54.000Z"
   }
 ]
