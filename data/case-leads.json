@@ -1,5 +1,75 @@
 [
   {
+    "id": "1yh782i",
+    "title": "i built an android notes app where an ai tutor marks your handwritten work instead of giving you the answer",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh782i/i_built_an_android_notes_app_where_an_ai_tutor/",
+    "excerpt": "been building this all semester bc android has no good notes app that actually helps you study you write out a problem with your pen, hit check, and it marks wh…",
+    "createdAt": "2026-12-10T02:03:50.000Z"
+  },
+  {
+    "id": "1yh75i6",
+    "title": "I designed two daily browser games (ForeThought & FlopShot) and built them with an AI assistant",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh75i6/i_designed_two_daily_browser_games_forethought/",
+    "excerpt": "I created ForeThought (& internal game FlopShot) because I personally enjoy the daily question games like Krillion, Wordle, and others. But, IRL--I am a huge go…",
+    "createdAt": "2026-12-10T02:00:15.000Z"
+  },
+  {
+    "id": "1yh74qw",
+    "title": "I made a free app that turns your long videos into Shorts automatically: looking for feedback",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh74qw/i_made_a_free_app_that_turns_your_long_videos/",
+    "excerpt": "Hey everyone. I kept spending hours cutting my long videos into Shorts, so I built a Windows app that does it for me, and I'm giving it away free. You paste a l…",
+    "createdAt": "2026-12-10T01:59:16.000Z"
+  },
+  {
+    "id": "1yh6zvp",
+    "title": "I made an app so I can find any card, ID or policy detail in seconds and never miss a renewal again",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh6zvp/i_made_an_app_so_i_can_find_any_card_id_or_policy/",
+    "excerpt": "I kept losing time hunting for stuff: which card expires when, my insurance policy number, my bank account details, ID numbers for some form. It was spread acro…",
+    "createdAt": "2026-12-10T01:52:00.000Z"
+  },
+  {
+    "id": "1yh6zli",
+    "title": "MomCRM: an open-source PSA/CRM for small IT shops, with tickets, SLAs, billing and a client portal (MIT, Docker)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh6zli/momcrm_an_opensource_psacrm_for_small_it_shops/",
+    "excerpt": "I've spent the last 7 years building software for IT providers. My latest project is **MomCRM**, an open-source CRM and PSA for small IT providers and other ser…",
+    "createdAt": "2026-12-10T01:51:33.000Z"
+  },
+  {
+    "id": "1yh6x71",
+    "title": "I built a football squares board guests can fill from their phones",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh6x71/i_built_a_football_squares_board_guests_can_fill/",
+    "excerpt": "I built [GotSquares](https://www.gotsquares.com/football-squares-printable.html?utm_source=reddit&utm_medium=organic_social&utm_campaign=superbowl_lxi&utm_conte…",
+    "createdAt": "2026-12-10T01:48:04.000Z"
+  },
+  {
+    "id": "1yh6vev",
+    "title": "Couchbox - I got fed up with clunky live TV players so I made my own (Mac beta)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yh6vev/couchbox_i_got_fed_up_with_clunky_live_tv_players/",
+    "excerpt": "Hey all. I built this because I kept facing the same issues with every player I tried: cluttered, full of ads, or just clunky for the stuff I actually wanted, l…",
+    "createdAt": "2026-12-10T01:45:32.000Z"
+  },
+  {
     "id": "1ygenid",
     "title": "I was tired of using multiple (and expensive) apps for tracking workouts and nutrition, so I built a free fitness app with workout logging, meal scanning and an AI coach. Would love your feedback",
     "sourceName": "Reddit · r/SideProject",
@@ -1128,75 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y30rrp/where_i_draw_the_line_on_taking_credit_for_an_app/",
     "excerpt": "This is my first blog post. I’m starting to share my thoughts and my technical knowledge here, in medium-sized posts. The writing will improve over time, so ple…",
     "createdAt": "2026-11-22T21:42:21.000Z"
-  },
-  {
-    "id": "1y2yhcr",
-    "title": "I built an on-device photo upscaler for Android (iPhone version in review) with Claude Code. Here's what was hard",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y2yhcr/i_built_an_ondevice_photo_upscaler_for_android/",
-    "excerpt": "I built LocalSR, an open-source photo upscaler, first as a desktop app and now as a phone app. The Android version is out, and the iPhone version is in App Revi…",
-    "createdAt": "2026-11-22T20:02:48.000Z"
-  },
-  {
-    "id": "1y2dd5c",
-    "title": "ScreenRookie — Free App Store & Google Play screenshot maker",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2dd5c/screenrookie_free_app_store_google_play/",
-    "excerpt": "hey, i just launched [Screenrookie](https://www.screenrookie.com/), a website to make App Store and Google Play screenshots. you drop in your screens, add a dev…",
-    "createdAt": "2026-11-22T01:47:20.000Z"
-  },
-  {
-    "id": "1y2daxe",
-    "title": "I made a Mac app that sorts your YouTube watch history into folders, would love your thoughts",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2daxe/i_made_a_mac_app_that_sorts_your_youtube_watch/",
-    "excerpt": "Hey guys, I built this because my YouTube history (57,000+ videos) was impossible to search. Backwatch takes the history file Google lets you download (Google T…",
-    "createdAt": "2026-11-22T01:44:04.000Z"
-  },
-  {
-    "id": "1y2d63p",
-    "title": "Agents are working hard, the workflows are running... and I'm just too lazy to read all those logs so I made it looks fun",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2d63p/agents_are_working_hard_the_workflows_are_running/",
-    "excerpt": "Meet Agent Theater Because watching tiny agents do their jobs is way more fun than reading files 😆 It's a small Claude Code plugin that turns actual agent activ…",
-    "createdAt": "2026-11-22T01:36:56.000Z"
-  },
-  {
-    "id": "1y2d5oc",
-    "title": "I built an app where you can't message anyone. You have to volunteer together first, then hang out in person.",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2d5oc/i_built_an_app_where_you_cant_message_anyone_you/",
-    "excerpt": "Making friends as an adult is hard, and most social apps keep you stuck behind a screen. So I built the opposite. **Raccoons Unite** (raccoonsunite.com) is a fr…",
-    "createdAt": "2026-11-22T01:36:20.000Z"
-  },
-  {
-    "id": "1y2cx12",
-    "title": "I made a free Indian wedding invitation maker where the same card works in 6 languages",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2cx12/i_made_a_free_indian_wedding_invitation_maker/",
-    "excerpt": "Indian families send a card for nearly every function, and most of the time the same card has to go out in English for friends and in Hindi, Gujarati or another…",
-    "createdAt": "2026-11-22T01:23:50.000Z"
-  },
-  {
-    "id": "1y2cunr",
-    "title": "I built Hepta, a daily puzzle app for iOS: 7 original logic puzzles, one clock",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y2cunr/i_built_hepta_a_daily_puzzle_app_for_ios_7/",
-    "excerpt": "Hi r/SideProject! I'm a DevOps engineer by day, and I just shipped my first iOS app. What it is: every day everyone gets the same 7 short logic puzzles, one fro…",
-    "createdAt": "2026-11-22T01:20:24.000Z"
   }
 ]
