@@ -1,5 +1,45 @@
 [
   {
+    "id": "1yis0c9",
+    "title": "Oddzy.io - A daily game where you guess the odds of real-world things",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yis0c9/oddzyio_a_daily_game_where_you_guess_the_odds_of/",
+    "excerpt": "Hey everyone, I just launched my sideproject; Oddzy! Every day there's a new draw of 7 real-world scenarios, and you get 30 seconds each to guess the odds. Then…",
+    "createdAt": "2026-12-12T01:30:18.000Z"
+  },
+  {
+    "id": "1yis04m",
+    "title": "I got tired of progress photos that all look the same, so I made an app that turns 4 phone photos into a 3D model of your body",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yis04m/i_got_tired_of_progress_photos_that_all_look_the/",
+    "excerpt": "Couldn't tell if I was actually changing or just standing in better light. So I built this. You lean your phone against something, step back, and turn around on…",
+    "createdAt": "2026-12-12T01:30:00.000Z"
+  },
+  {
+    "id": "1yirwox",
+    "title": "I built a globe of the Earth in the terminal",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yirwox/i_built_a_globe_of_the_earth_in_the_terminal/",
+    "excerpt": "I built a tool for visualizing data on the Earth in the terminal. You run commands to move around it and load your own data onto it. It draws that data on the m…",
+    "createdAt": "2026-12-12T01:24:50.000Z"
+  },
+  {
+    "id": "1yirqh3",
+    "title": "Visibite - a calorie tracker where barcode scanning stays free",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yirqh3/visibite_a_calorie_tracker_where_barcode_scanning/",
+    "excerpt": "I built Visibite after getting annoyed at calorie apps that lock barcode scanning and label reading behind an $80/year subscription, and then still miss half th…",
+    "createdAt": "2026-12-12T01:15:45.000Z"
+  },
+  {
     "id": "1yh782i",
     "title": "i built an android notes app where an ai tutor marks your handwritten work instead of giving you the answer",
     "sourceName": "Reddit · r/SideProject",
@@ -1158,45 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y35p48/i_built_a_free_personal_budgeting_tool_that_keeps/",
     "excerpt": "Hi everyone! I’d like to share a little project I’ve been working on: \\*\\*TervixaVault.com\\*\\*. It’s a simple, privacy-focused personal budgeting calculator des…",
     "createdAt": "2026-11-23T01:34:32.000Z"
-  },
-  {
-    "id": "1y352vj",
-    "title": "Peep: A file explorer that previews images, videos, audio, mermaid & markdown",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y352vj/peep_a_file_explorer_that_previews_images_videos/",
-    "excerpt": "I've been working on a lot of media projects lately, and it was annoying having to leave the terminal and open another app just to check a file. So this weekend…",
-    "createdAt": "2026-11-23T01:02:46.000Z"
-  },
-  {
-    "id": "1y34s8o",
-    "title": "I'm an art director, not a developer: I built a procedural skybox generator with Claude for our space game",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y34s8o/im_an_art_director_not_a_developer_i_built_a/",
-    "excerpt": "Hi everyone! First of all, sorry if my tone sounds a bit formal: I'm not a native English speaker and I use AI to translate. In this post I want to show you a p…",
-    "createdAt": "2026-11-23T00:48:42.000Z"
-  },
-  {
-    "id": "1y313o5",
-    "title": "DreamSync, Linux Ambient Light application",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y313o5/dreamsync_linux_ambient_light_application/",
-    "excerpt": "Hello all, Was bored one day and decided to \"create\" an application for my govee LED strip. Using Google Antigravity I have created DreamSync, a wayland display…",
-    "createdAt": "2026-11-22T21:57:25.000Z"
-  },
-  {
-    "id": "1y30rrp",
-    "title": "Where I draw the line on taking credit for an app I built with AI",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y30rrp/where_i_draw_the_line_on_taking_credit_for_an_app/",
-    "excerpt": "This is my first blog post. I’m starting to share my thoughts and my technical knowledge here, in medium-sized posts. The writing will improve over time, so ple…",
-    "createdAt": "2026-11-22T21:42:21.000Z"
   }
 ]
