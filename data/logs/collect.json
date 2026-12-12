@@ -1,5 +1,35 @@
 [
   {
+    "ranAt": "2026-12-12T01:14:59.084Z",
+    "sources": [
+      {
+        "name": "机器之心",
+        "ok": false,
+        "fetched": 0,
+        "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
+      },
+      {
+        "name": "量子位",
+        "ok": true,
+        "fetched": 8,
+        "error": ""
+      },
+      {
+        "name": "36氪",
+        "ok": true,
+        "fetched": 7,
+        "error": ""
+      },
+      {
+        "name": "InfoQ 中文",
+        "ok": true,
+        "fetched": 16,
+        "error": ""
+      }
+    ],
+    "added": 9
+  },
+  {
     "ranAt": "2026-12-11T13:13:34.085Z",
     "sources": [
       {
@@ -388,35 +418,5 @@
       }
     ],
     "added": 16
-  },
-  {
-    "ranAt": "2026-12-05T01:09:58.673Z",
-    "sources": [
-      {
-        "name": "机器之心",
-        "ok": false,
-        "fetched": 0,
-        "error": "Unexpected close tag\nLine: 16\nColumn: 19\nChar: >"
-      },
-      {
-        "name": "量子位",
-        "ok": true,
-        "fetched": 5,
-        "error": ""
-      },
-      {
-        "name": "36氪",
-        "ok": true,
-        "fetched": 3,
-        "error": ""
-      },
-      {
-        "name": "InfoQ 中文",
-        "ok": true,
-        "fetched": 12,
-        "error": ""
-      }
-    ],
-    "added": 0
   }
 ]
