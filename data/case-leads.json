@@ -1,5 +1,45 @@
 [
   {
+    "id": "1yjjop7",
+    "title": "made a website that lets you absolutely violate your friends peace [PRANKS]",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yjjop7/made_a_website_that_lets_you_absolutely_violate/",
+    "excerpt": "So I made this little website called SoundTags. basically you can make fake website experiences and attach sounds to stuff, then send them to your friends. imag…",
+    "createdAt": "2026-12-13T02:04:48.000Z"
+  },
+  {
+    "id": "1yjjhqy",
+    "title": "Grain Master: a sorting game where chopsticks handle everything from beans to chess pieces",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yjjhqy/grain_master_a_sorting_game_where_chopsticks/",
+    "excerpt": "Sharing Grain Master, a small PC sorting game built around one interaction: pick up an object with chopsticks and move it to its matching area. This clip shows …",
+    "createdAt": "2026-12-13T01:54:07.000Z"
+  },
+  {
+    "id": "1yjj22u",
+    "title": "As a quadriplegic, I built a note app for myself that shows the whole page on my computer screen, and it became my first Play Store app",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yjj22u/as_a_quadriplegic_i_built_a_note_app_for_myself/",
+    "excerpt": "Hey everyone, I'm a mechanical engineering student and a quadriplegic. I can't write with pen and paper, so I write with my thumb on my phone, which sits on a m…",
+    "createdAt": "2026-12-13T01:29:05.000Z"
+  },
+  {
+    "id": "1yjiv2l",
+    "title": "I built a mobile field service management platform for independent contractors and small businesses — and Apple finally approved it.",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yjiv2l/i_built_a_mobile_field_service_management/",
+    "excerpt": "Over the last year, I’ve been developing JackDeck, an iOS app designed to help independent contractors manage their jobs, customers, schedules and teams without…",
+    "createdAt": "2026-12-13T01:18:11.000Z"
+  },
+  {
     "id": "1yis0c9",
     "title": "Oddzy.io - A daily game where you guess the odds of real-world things",
     "sourceName": "Reddit · r/SideProject",
@@ -1158,45 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y368qm/shipped_a_few_mvps_for_founders_this_year_the/",
     "excerpt": "Been building mvps and apps for early stage founders for a while now, couple of them are live on the app store and play store. and honestly the same mistakes ke…",
     "createdAt": "2026-11-23T02:01:56.000Z"
-  },
-  {
-    "id": "1y365u4",
-    "title": "I built the car app I wanted for myself: service history, fuel, costs and an AI you can ask about your car",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y365u4/i_built_the_car_app_i_wanted_for_myself_service/",
-    "excerpt": "I kept losing track of when I last changed the oil, how much I actually spend on my car, and when inspection was due. Notes app, receipts in the glovebox, remin…",
-    "createdAt": "2026-11-23T01:58:25.000Z"
-  },
-  {
-    "id": "1y3642l",
-    "title": "I built a free Black Desert Online Central Market Tax Calculator (Value Pack + Family Fame + Rich Merchant's Ring)",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y3642l/i_built_a_free_black_desert_online_central_market/",
-    "excerpt": "Hey everyone, I put together a small, fast browser calculator for Black Desert Online players who want to check their exact Central Market silver payout before …",
-    "createdAt": "2026-11-23T01:55:58.000Z"
-  },
-  {
-    "id": "1y35py4",
-    "title": "I built a pomodoro idle game that plays itself when you work",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y35py4/i_built_a_pomodoro_idle_game_that_plays_itself/",
-    "excerpt": "I built a web text-based game that plays itself while you work. [https://zugkai.com](https://zugkai.com) Current content: with equipment, story, irl goal settin…",
-    "createdAt": "2026-11-23T01:35:45.000Z"
-  },
-  {
-    "id": "1y35p48",
-    "title": "I built a free personal budgeting tool that keeps your financial data in your browser.",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 0,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y35p48/i_built_a_free_personal_budgeting_tool_that_keeps/",
-    "excerpt": "Hi everyone! I’d like to share a little project I’ve been working on: \\*\\*TervixaVault.com\\*\\*. It’s a simple, privacy-focused personal budgeting calculator des…",
-    "createdAt": "2026-11-23T01:34:32.000Z"
   }
 ]
