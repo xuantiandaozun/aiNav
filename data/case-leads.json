@@ -1,5 +1,55 @@
 [
   {
+    "id": "1ykbc6v",
+    "title": "AIComics - Turn a written story into comic panels and chapters",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ykbc6v/aicomics_turn_a_written_story_into_comic_panels/",
+    "excerpt": "Disclosure up front: I'm the developer of AIComics, so this is self-promotion — posting here for constructive feedback. I built AIComics for people who have a s…",
+    "createdAt": "2026-12-14T02:02:29.000Z"
+  },
+  {
+    "id": "1ykb9l1",
+    "title": "ot annoyed paying per-site for static HTML form backends so I spun up a $5/mo flat one on my mini PC",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ykb9l1/ot_annoyed_paying_persite_for_static_html_form/",
+    "excerpt": ">",
+    "createdAt": "2026-12-14T01:58:57.000Z"
+  },
+  {
+    "id": "1ykb755",
+    "title": "A week of \"it worked\" that hadn't: what finally made my automation trustworthy",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ykb755/a_week_of_it_worked_that_hadnt_what_finally_made/",
+    "excerpt": "I built a small browser automation engine for sites that have no API, no stable ids, and forms that re-render while you type into them. Four failures that all l…",
+    "createdAt": "2026-12-14T01:55:20.000Z"
+  },
+  {
+    "id": "1ykb49k",
+    "title": "I built a video editor where you type the edit instead of keyframing it",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ykb49k/i_built_a_video_editor_where_you_type_the_edit/",
+    "excerpt": "Upload a clip, write what you want (\"cut the pauses, add captions, make it a pencil sketch\") and it does the edit. You see the price before it runs, then fix an…",
+    "createdAt": "2026-12-14T01:51:01.000Z"
+  },
+  {
+    "id": "1ykb3va",
+    "title": "5 weeks in: ~680 downloads, ~$560, #1 for my main search term",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ykb3va/5_weeks_in_680_downloads_560_1_for_my_main_search/",
+    "excerpt": "I'm a motion designer who builds small iOS apps on the side. This one came from my own problem: I'd make a normal edit to a real photo (a Lightroom tweak, remov…",
+    "createdAt": "2026-12-14T01:50:28.000Z"
+  },
+  {
     "id": "1yjjop7",
     "title": "made a website that lets you absolutely violate your friends peace [PRANKS]",
     "sourceName": "Reddit · r/SideProject",
@@ -1148,55 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40mg9/long_vibe_coding_sessions_this_harness_lets_you/",
     "excerpt": "The games are fun and it has the bet harness pets.",
     "createdAt": "2026-11-24T01:44:59.000Z"
-  },
-  {
-    "id": "1y40k82",
-    "title": "Tired of paying monthly rent just to open my own files, so I built a 100% free, zero-server alternative to Microsoft 365",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40k82/tired_of_paying_monthly_rent_just_to_open_my_own/",
-    "excerpt": "Let’s be honest: basic document and spreadsheet editing has been held hostage by monthly subscriptions for way too long. Every time you just want to open an .xl…",
-    "createdAt": "2026-11-24T01:42:02.000Z"
-  },
-  {
-    "id": "1y40js3",
-    "title": "LOFTLE!",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40js3/loftle/",
-    "excerpt": "Hi guys, I just made a game like Krillion! It's called Loftle, a trivia-based daily word game inspired by Name, Place, Animal, Thing. The rarer your answers, th…",
-    "createdAt": "2026-11-24T01:41:23.000Z"
-  },
-  {
-    "id": "1y40cvu",
-    "title": "I built a free wedding-day timeline planner (no account, local-only). Feedback welcome",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40cvu/i_built_a_free_weddingday_timeline_planner_no/",
-    "excerpt": "ou add your ceremony time and events, it calculates the times, flags overlaps and tight travel, and gives you a printable run sheet. Everything stays in your br…",
-    "createdAt": "2026-11-24T01:31:43.000Z"
-  },
-  {
-    "id": "1y3vcsq",
-    "title": "What's your best measure of intelligence in AI coding tools?",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 54,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y3vcsq/whats_your_best_measure_of_intelligence_in_ai/",
-    "excerpt": "I keep seeing two kinds of posts here: people who can't stand vibe coding, and people who went from hating it to using AI every day. I'm in the second group. As…",
-    "createdAt": "2026-11-23T21:52:00.000Z"
-  },
-  {
-    "id": "1y368qm",
-    "title": "Shipped a few mvps for founders this year, the mistakes i see over and over",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y368qm/shipped_a_few_mvps_for_founders_this_year_the/",
-    "excerpt": "Been building mvps and apps for early stage founders for a while now, couple of them are live on the app store and play store. and honestly the same mistakes ke…",
-    "createdAt": "2026-11-23T02:01:56.000Z"
   }
 ]

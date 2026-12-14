@@ -1,5 +1,48 @@
 [
   {
+    "ranAt": "2026-12-14T02:06:01.946Z",
+    "sources": [
+      {
+        "name": "reddit-seeds",
+        "ok": true,
+        "fetched": 3,
+        "error": ""
+      },
+      {
+        "name": "r/vibecoding",
+        "ok": false,
+        "fetched": 0,
+        "error": "HTTP 422"
+      },
+      {
+        "name": "r/SideProject",
+        "ok": true,
+        "fetched": 20,
+        "error": "",
+        "via": "archive"
+      },
+      {
+        "name": "r/indiehackers",
+        "ok": false,
+        "fetched": 0,
+        "error": "HTTP 422"
+      },
+      {
+        "name": "hn:vibe coding",
+        "ok": true,
+        "fetched": 15,
+        "error": ""
+      },
+      {
+        "name": "hn:AI side project revenue",
+        "ok": true,
+        "fetched": 10,
+        "error": ""
+      }
+    ],
+    "kept": 120
+  },
+  {
     "ranAt": "2026-12-13T02:06:12.309Z",
     "sources": [
       {
@@ -532,51 +575,6 @@
   },
   {
     "ranAt": "2026-12-01T02:06:11.277Z",
-    "sources": [
-      {
-        "name": "reddit-seeds",
-        "ok": true,
-        "fetched": 3,
-        "error": ""
-      },
-      {
-        "name": "r/vibecoding",
-        "ok": true,
-        "fetched": 25,
-        "error": "",
-        "via": "archive"
-      },
-      {
-        "name": "r/SideProject",
-        "ok": true,
-        "fetched": 20,
-        "error": "",
-        "via": "archive"
-      },
-      {
-        "name": "r/indiehackers",
-        "ok": true,
-        "fetched": 15,
-        "error": "",
-        "via": "archive"
-      },
-      {
-        "name": "hn:vibe coding",
-        "ok": true,
-        "fetched": 15,
-        "error": ""
-      },
-      {
-        "name": "hn:AI side project revenue",
-        "ok": true,
-        "fetched": 10,
-        "error": ""
-      }
-    ],
-    "kept": 120
-  },
-  {
-    "ranAt": "2026-11-30T02:05:24.261Z",
     "sources": [
       {
         "name": "reddit-seeds",
