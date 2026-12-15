@@ -1,5 +1,65 @@
 [
   {
+    "id": "1yl4m7q",
+    "title": "Auto fill and submit job application (Almost on any career website - Workdat, IMCS, ashby, lever, and more)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yl4m7q/auto_fill_and_submit_job_application_almost_on/",
+    "excerpt": "Hey r/SideProject! Like a lot of people job hunting right now, I got completely burned out by spending 15 minutes per application re-typing my résumé into Workd…",
+    "createdAt": "2026-12-15T02:00:02.000Z"
+  },
+  {
+    "id": "1yl4kdb",
+    "title": "Upsy Daze - I built a daily trivia game where rare answers score higher. Is eight questions too short?",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yl4kdb/upsy_daze_i_built_a_daily_trivia_game_where_rare/",
+    "excerpt": "I’m a fashion designer, and I used Claude to build a game I wanted to play over coffee. It’s called [Upsy Daze](https://upsydaze.com/). It’s free and runs in yo…",
+    "createdAt": "2026-12-15T01:57:30.000Z"
+  },
+  {
+    "id": "1yl4994",
+    "title": "I got tired of pinch-zooming the Cloudflare dashboard at 2am, so I built a native one (1.3 is out)",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yl4994/i_got_tired_of_pinchzooming_the_cloudflare/",
+    "excerpt": "I am the solo developer of DashFlare. I run a bunch of sites behind Cloudflare and what finally broke me was checking them from my phone in bed, zooming into a …",
+    "createdAt": "2026-12-15T01:41:53.000Z"
+  },
+  {
+    "id": "1yl2q6q",
+    "title": "Interesting post on /OpenaiCodex (vs /Codex ???): \"How come OpenAI isn't showing us their vibe-coded software?\"",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yl2q6q/interesting_post_on_openaicodex_vs_codex_how_come/",
+    "excerpt": "Original: [https://www.reddit.com/r/OpenAI/comments/1yjks50/if\\_their\\_models\\_are\\_that\\_good\\_how\\_come\\_openai/](https://www.reddit.com/r/OpenAI/comments/1yj…",
+    "createdAt": "2026-12-15T00:27:09.000Z"
+  },
+  {
+    "id": "1yl2e4s",
+    "title": "Bipartisan SAFE and TRACE bills target AI with strict developer liability — proposals would let the US block open-weight downloads and force bank-style ID checks on HuggingFace",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yl2e4s/bipartisan_safe_and_trace_bills_target_ai_with/",
+    "excerpt": "This week, a post on X viewed about 1.5 million times claimed that the U.S. House was moving to fine people $10,000 for downloading a Chinese AI model without s…",
+    "createdAt": "2026-12-15T00:11:01.000Z"
+  },
+  {
+    "id": "1yl1ko1",
+    "title": "A prototyped AI lesson marker",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yl1ko1/a_prototyped_ai_lesson_marker/",
+    "excerpt": "So hey everyone, this would be my first post. I vibe coded a prototype of an idea I just got. Since no one has been making new programming videos for years now,…",
+    "createdAt": "2026-12-14T23:36:57.000Z"
+  },
+  {
     "id": "1ykbc6v",
     "title": "AIComics - Turn a written story into comic panels and chapters",
     "sourceName": "Reddit · r/SideProject",
@@ -1138,65 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4ut0k/shortlify/",
     "excerpt": "Hello, Built a web app for non technical people make shorts on youtube. Please take it for a spin and give me some feedback. Thank you! [https://www.shortlify.a…",
     "createdAt": "2026-11-25T01:33:35.000Z"
-  },
-  {
-    "id": "1y4upcu",
-    "title": "Who wants to build GTA 7? [NSFW]",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y4upcu/who_wants_to_build_gta_7_nsfw/",
-    "excerpt": "DISCLAIMER: 18+ ONLY. I'm trying to set up a team of the best vibecoders/animators/3d modelers/swe in this sub to finish a GTA style game called World Wide Mena…",
-    "createdAt": "2026-11-25T01:28:33.000Z"
-  },
-  {
-    "id": "1y4um00",
-    "title": "I am not special. I like to experiment.",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y4um00/i_am_not_special_i_like_to_experiment/",
-    "excerpt": "I realize this isn’t cool to anyone outside my particular industry or area of interest, but I built this really simple procedural terrain generator (it’s about …",
-    "createdAt": "2026-11-25T01:23:35.000Z"
-  },
-  {
-    "id": "1y40xet",
-    "title": "A Reddit tester asked for background sound without another story, so I added it to my bedtime app",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40xet/a_reddit_tester_asked_for_background_sound/",
-    "excerpt": "Hey r/SideProject, One thing I’ve learned building a bedtime app after work: getting the audio to play is the easy part. Making it usable when you’re exhausted …",
-    "createdAt": "2026-11-24T02:00:10.000Z"
-  },
-  {
-    "id": "1y40w5e",
-    "title": "I built Jarrie, an app where your friends rate movies, food, books and places, all in one feed",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40w5e/i_built_jarrie_an_app_where_your_friends_rate/",
-    "excerpt": "My friends text me \"that movie was a 4/10\" and \"skip that restaurant,\" and it all gets lost in group chats. So I built a place for it. **What it does:** * Rate …",
-    "createdAt": "2026-11-24T01:58:27.000Z"
-  },
-  {
-    "id": "1y40o05",
-    "title": "Made a notes app. Now I finally have a place where I can write down all the ideas for my side projects",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40o05/made_a_notes_app_now_i_finally_have_a_place_where/",
-    "excerpt": "I wanted to challenge the idea that I needed to innovate or be original to create value. Or that you couldn’t “innovate” by just creating a really nice user exp…",
-    "createdAt": "2026-11-24T01:47:05.000Z"
-  },
-  {
-    "id": "1y40mg9",
-    "title": "Long vibe coding sessions? This harness lets you game on your wallpaper.",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y40mg9/long_vibe_coding_sessions_this_harness_lets_you/",
-    "excerpt": "The games are fun and it has the bet harness pets.",
-    "createdAt": "2026-11-24T01:44:59.000Z"
   }
 ]
