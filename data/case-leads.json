@@ -1,5 +1,25 @@
 [
   {
+    "id": "1ylxs0z",
+    "title": "I made 6 minimal offline apps for everyone. <Form follows VERB>",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ylxs0z/i_made_6_minimal_offline_apps_for_everyone_form/",
+    "excerpt": "Hi everyone, I'm a designer/ traveler, and I believe a good design can change things, even if only a little. So for the past year I've been building a family of…",
+    "createdAt": "2026-12-16T02:01:22.000Z"
+  },
+  {
+    "id": "1ylxguo",
+    "title": "I built 'Cleverly Wrong', a daily game where you guess numbers you can't possibly know 🫠",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1ylxguo/i_built_cleverly_wrong_a_daily_game_where_you/",
+    "excerpt": "Every day there are six questions with a number for an answer. \\- How many Earths would fit inside the Sun? \\- How far does the average person walk in a lifetim…",
+    "createdAt": "2026-12-16T01:45:45.000Z"
+  },
+  {
     "id": "1yl4m7q",
     "title": "Auto fill and submit job application (Almost on any career website - Workdat, IMCS, ashby, lever, and more)",
     "sourceName": "Reddit · r/SideProject",
@@ -1178,25 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4uwz8/dr_tube_cure_your_youtube_feed/",
     "excerpt": "**I made Dr. Tube — browse YouTube by categories,** `#hashtags`**, eras (like 2006–2011), and low view counts with zero algorithm, logins, or API keys** I misse…",
     "createdAt": "2026-11-25T01:39:16.000Z"
-  },
-  {
-    "id": "1y4uudi",
-    "title": "I made an app! Meet Sheed",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4uudi/i_made_an_app_meet_sheed/",
-    "excerpt": "Hi! Full disclosure: I'm the developer, and this is my own app. I've wanted to make my own camera app for years, but I'm not a full-time iOS developer, so it al…",
-    "createdAt": "2026-11-25T01:35:35.000Z"
-  },
-  {
-    "id": "1y4ut0k",
-    "title": "Shortlify",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4ut0k/shortlify/",
-    "excerpt": "Hello, Built a web app for non technical people make shorts on youtube. Please take it for a spin and give me some feedback. Thank you! [https://www.shortlify.a…",
-    "createdAt": "2026-11-25T01:33:35.000Z"
   }
 ]
