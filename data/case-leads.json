@@ -1,5 +1,85 @@
 [
   {
+    "id": "1yn9d7g",
+    "title": "Distraction free writing for free",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yn9d7g/distraction_free_writing_for_free/",
+    "excerpt": "I built [FormatBaby](https://formatbaby.com) around a simple idea: get the scene out of your head first. Deal with formatting afterward. It’s a browser-based wr…",
+    "createdAt": "2026-12-17T18:10:08.000Z"
+  },
+  {
+    "id": "1yn99ix",
+    "title": "The biggest UX decision in my Windows side project was what to ask permission for",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yn99ix/the_biggest_ux_decision_in_my_windows_side/",
+    "excerpt": "I started ChatGPT Windows Operator with the small task of opening an app, trying an action, and looking again to see whether it worked. The side project got mor…",
+    "createdAt": "2026-12-17T18:06:05.000Z"
+  },
+  {
+    "id": "1yn99b3",
+    "title": "I launched my first Android app: a private local first subscription tracker",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yn99b3/i_launched_my_first_android_app_a_private_local/",
+    "excerpt": "Built with Expo / React Native. Free with no card limit; one optional purchase unlocks the deeper Insights. [https://play.google.com/store/apps/details?id=com.p…",
+    "createdAt": "2026-12-17T18:05:52.000Z"
+  },
+  {
+    "id": "1yn8zd7",
+    "title": "I built mykalle, a calendar-first work order app for small maintenance, fleet and delivery teams",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yn8zd7/i_built_mykalle_a_calendarfirst_work_order_app/",
+    "excerpt": "I built a paller / calendar app called mykalle. It's a work order app that starts from the calendar. I made it for people running maintenance jobs, vans or deli…",
+    "createdAt": "2026-12-17T17:55:21.000Z"
+  },
+  {
+    "id": "1yn8xb9",
+    "title": "I made a browser-based 4K background remover so you don't have to upload photos or pay per export",
+    "sourceName": "Reddit · r/SideProject",
+    "subreddit": "SideProject",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1yn8xb9/i_made_a_browserbased_4k_background_remover_so/",
+    "excerpt": "Got annoyed that almost every background remover either caps free downloads at low-res or forces you to upload everything to their servers. I built RemoveBG4K (…",
+    "createdAt": "2026-12-17T17:52:58.000Z"
+  },
+  {
+    "id": "1yn8i9w",
+    "title": "My classic city builder game - updated (free & run in browser)",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yn8i9w/my_classic_city_builder_game_updated_free_run_in/",
+    "excerpt": "Hi here, I had a lot of fun making this retro city builder. I spent 4 weeks polishing it and I'm proud of the result :) The game is balanced and you can go unti…",
+    "createdAt": "2026-12-17T17:36:02.000Z"
+  },
+  {
+    "id": "1yn8a1b",
+    "title": "The Closet has only been open a week and broke 100k games played with 40 new game additions requested by the community to put it over 200 free games with no ads! Learnings from the first week...",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 1,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yn8a1b/the_closet_has_only_been_open_a_week_and_broke/",
+    "excerpt": "A week ago I launched [My Game Closet](https://mygamecloset.com/), now 200+ card, board, word and party games in the browser. Free, no ads, no sign-up. I built …",
+    "createdAt": "2026-12-17T17:26:48.000Z"
+  },
+  {
+    "id": "1yn5nd6",
+    "title": "Any one else notice GPT just removed being able to use voice calls and non-instant regular chats unless you have tokens? Considering canceling my Plus sub now as it just lost what made it so worth it to me.",
+    "sourceName": "Reddit · r/vibecoding",
+    "subreddit": "vibecoding",
+    "score": 5,
+    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1yn5nd6/any_one_else_notice_gpt_just_removed_being_able/",
+    "excerpt": "Does anyone not mind or think it wont impact them? I feel like most people wont be happy about this change.",
+    "createdAt": "2026-12-17T15:40:20.000Z"
+  },
+  {
     "id": "1ylxs0z",
     "title": "I made 6 minimal offline apps for everyone. <Form follows VERB>",
     "sourceName": "Reddit · r/SideProject",
@@ -1118,85 +1198,5 @@
     "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y6h2tf/quotebench_a_free_tool_for_comparing_packaging/",
     "excerpt": "The cheaper box can cost $410 more. In the demo, I only need 250 boxes, but the supplier with the lower unit price makes me buy 500. That’s why I put together Q…",
     "createdAt": "2026-11-27T01:37:51.000Z"
-  },
-  {
-    "id": "1y6h141",
-    "title": "Built an iOS/Android app to run the Pi coding agent on my own server from my phone",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y6h141/built_an_iosandroid_app_to_run_the_pi_coding/",
-    "excerpt": "I got tired of walking back to my desk just to check on a long-running Pi task, so I built Pi Remote. Your phone connects over SSH to a Linux server you own; a …",
-    "createdAt": "2026-11-27T01:35:08.000Z"
-  },
-  {
-    "id": "1y6h0nn",
-    "title": "I started a little project called Fawn — a stranger friend you can talk to ♡",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y6h0nn/i_started_a_little_project_called_fawn_a_stranger/",
-    "excerpt": "Sometimes you just want to tell someone about your day, vent about something that’s bothering you, or talk about something you don’t feel comfortable sharing wi…",
-    "createdAt": "2026-11-27T01:34:25.000Z"
-  },
-  {
-    "id": "1y6b3ph",
-    "title": "we didnt have a Macy's day parade this year but instalanding is dropping some roasted HTML for free and open source",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 0,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y6b3ph/we_didnt_have_a_macys_day_parade_this_year_but/",
-    "excerpt": "I hope everyone is feeling grateful to be alive and well today. For those of you looking to cook and vibe code at the same time, here are some goodies: [https:/…",
-    "createdAt": "2026-11-26T20:34:41.000Z"
-  },
-  {
-    "id": "1y5oiq0",
-    "title": "AI will clone your game (if you're lucky) - a counterpoint to the fear and anxiety around making a game when AI exists.",
-    "sourceName": "Reddit · r/vibecoding",
-    "subreddit": "vibecoding",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/vibecoding/comments/1y5oiq0/ai_will_clone_your_game_if_youre_lucky_a/",
-    "excerpt": "I keep seeing the same question here and in other dev communities: \"Is it worth making a game today if AI can just copy it in a day?\" People are pulling demos a…",
-    "createdAt": "2026-11-26T01:29:39.000Z"
-  },
-  {
-    "id": "1y4ve9o",
-    "title": "Got tired of ChatGPT explaining confusing text with more text, so I built something that draws and narrates it",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4ve9o/got_tired_of_chatgpt_explaining_confusing_text/",
-    "excerpt": "You can test it on any confusing paragraph or random topic.",
-    "createdAt": "2026-11-25T02:02:30.000Z"
-  },
-  {
-    "id": "1y4v8jz",
-    "title": "I built Memento, an app that shows the gap between what you say matters and where your time actually goes",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4v8jz/i_built_memento_an_app_that_shows_the_gap_between/",
-    "excerpt": "Most habit trackers get abandoned within a week, me included. I wanted something closer to a mirror than a to-do list. **Memento** is inspired by Stoicism and m…",
-    "createdAt": "2026-11-25T01:55:03.000Z"
-  },
-  {
-    "id": "1y4v1zr",
-    "title": "I built a family of 9 free sites that show how old people were when things happened",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4v1zr/i_built_a_family_of_9_free_sites_that_show_how/",
-    "excerpt": "It started with \"how old was that actor in that movie?\" and grew into nine sites covering movies/TV, music, sports, books, games, art, history, science and poli…",
-    "createdAt": "2026-11-25T01:45:37.000Z"
-  },
-  {
-    "id": "1y4uwz8",
-    "title": "Dr. Tube — Cure Your YouTube Feed",
-    "sourceName": "Reddit · r/SideProject",
-    "subreddit": "SideProject",
-    "score": 1,
-    "sourceUrl": "https://www.reddit.com/r/SideProject/comments/1y4uwz8/dr_tube_cure_your_youtube_feed/",
-    "excerpt": "**I made Dr. Tube — browse YouTube by categories,** `#hashtags`**, eras (like 2006–2011), and low view counts with zero algorithm, logins, or API keys** I misse…",
-    "createdAt": "2026-11-25T01:39:16.000Z"
   }
 ]
