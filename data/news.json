@@ -1,5 +1,88 @@
 [
   {
+    "title": "中信建投：持续看好国产算力、高速光模块及光器件",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122680306667528?f=rss",
+    "publishedAt": "2026-12-22T01:10:08.000Z",
+    "excerpt": "36氪获悉，中信建投指出，Agent加速落地及AI商业化提速有望推动算力需求持续增长，叠加国产芯片训练突破及海外光互连升级，持续看好国产算力、高速光模块及光器件。",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.246Z"
+  },
+  {
+    "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用‌",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122665753235465?f=rss",
+    "publishedAt": "2026-12-22T00:50:16.000Z",
+    "excerpt": "一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法院表示，Meta未能兑现其承诺的隐私控制——即Muse会尊重这些控制。他说，他有理由…",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.247Z"
+  },
+  {
+    "title": "华泰证券电子板块2027年度展望：AI技术创新潮起，国产自主可控加速",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122673925738753?f=rss",
+    "publishedAt": "2026-12-22T00:48:32.000Z",
+    "excerpt": "36氪获悉，华泰证券电子板块2027年度展望认为，2027年AI推理需求延续扩张，算力产业链在需求增长与供给约束共同作用下呈现结构性分化，高端环节量价齐升与国产芯片替代提速构成核心看点。看好三条主线：AI链方向，全球云厂商资本开支维持高增，BIS新规驱动国产AI芯片加速替代，超节…",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.247Z"
+  },
+  {
+    "title": "英伟达CEO黄仁勋致信员工再次道歉，承诺重建信任并加强技术保护",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122651858407427?f=rss",
+    "publishedAt": "2026-12-22T00:40:10.000Z",
+    "excerpt": "当地时间12月21日，英伟达首席执行官黄仁勋在年终致员工信中再次表达歉意，称自己辜负了员工，将努力重新赢得信任，并以更好的方式领导公司。黄仁勋在信中表示，公司将通过加强董事会监督，以及调整合规、安全和情报管理团队，进一步保护公司技术。他还强调支持开放权重人工智能模型，认为开放AI…",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.247Z"
+  },
+  {
+    "title": "Anthropic更新Claude宪法，新增多智能体协作规范并强调安全优先",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122651007160329?f=rss",
+    "publishedAt": "2026-12-22T00:36:22.000Z",
+    "excerpt": "当地时间12月21日，Anthropic发布Claude宪法第二版，进一步明确模型训练所追求的行为准则和价值观。新版文件大幅精简篇幅，新增人工智能智能体自主协作规范，要求Claude以专业方式与其他智能体合作，同时拒绝参与非法行为，并在发现此类行为时向适当的人类人员报告。新版还将…",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.247Z"
+  },
+  {
+    "title": "Anthropic试行AI自我改进限速机制",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122646113865989?f=rss",
+    "publishedAt": "2026-12-22T00:28:21.000Z",
+    "excerpt": "Anthropic发布公告称：“我们近期试行了对AI自我改进速度设置限制。在为期14天的试点期间，一款新型内部前沿模型可以用于安全研究及其他工作，但不得用于开发能力更强的模型。我们正在分享此次试点的经验和成果，希望为其他人工智能实验室及政策制定者提供参考。我们的目标是防止AI自我…",
+    "scenes": [
+      "coding"
+    ],
+    "collectedAt": "2026-12-22T01:10:39.247Z"
+  },
+  {
+    "title": "摩根大通：AI芯片融资将成为2027年投资级信贷市场最大挑战",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/newsflashes/4122642147102726?f=rss",
+    "publishedAt": "2026-12-22T00:20:20.000Z",
+    "excerpt": "摩根大通预计，2027年人工智能相关投资级债券发行规模将从2026年的近3000亿美元增至4500亿美元，其中数据中心和GPU项目债务融资将大幅增长，从今年的430亿美元升至2250亿美元。随着科技巨头继续大规模发债，数据中心和芯片项目融资将成为明年科技行业债券发行增长的主要动力…",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.247Z"
+  },
+  {
+    "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/p/4122647347581192?f=rss",
+    "publishedAt": "2026-12-22T00:14:03.000Z",
+    "excerpt": "今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出炉：5年期和1年期利率均维持不变 TOP…",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:39.246Z"
+  },
+  {
+    "title": "砸钱买算力不如把AI当员工养！中欧国际工商学院方跃破解企业AI转型难题｜MEET2027",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518444.html",
+    "publishedAt": "2026-12-21T18:42:33.000Z",
+    "excerpt": "“把AI当外挂换不来生产力”",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:37.817Z"
+  },
+  {
     "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5?utm_source=rss&utm_medium=article",
@@ -116,6 +199,28 @@
     "collectedAt": "2026-12-21T13:11:46.448Z"
   },
   {
+    "title": "AI圈爆火的Coding Video，LibTV100积分一条无限玩",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518369.html",
+    "publishedAt": "2026-12-21T10:55:33.000Z",
+    "excerpt": "不懂专业编程，也能用代码拍出商业级广告和CG感大片",
+    "scenes": [
+      "coding"
+    ],
+    "collectedAt": "2026-12-22T01:10:37.817Z"
+  },
+  {
+    "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518337.html",
+    "publishedAt": "2026-12-21T10:35:36.000Z",
+    "excerpt": "一场实操、六场分享，全景透视大模型高性能推理",
+    "scenes": [
+      "coding"
+    ],
+    "collectedAt": "2026-12-22T01:10:37.817Z"
+  },
+  {
     "title": "AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 | 早期项目",
     "sourceName": "36氪",
     "sourceUrl": "https://36kr.com/p/4094800338911751?f=rss",
@@ -136,6 +241,24 @@
     "collectedAt": "2026-12-21T13:11:48.022Z"
   },
   {
+    "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518294.html",
+    "publishedAt": "2026-12-21T08:12:50.000Z",
+    "excerpt": "五款Agent中仅一款通过率超50%",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:37.817Z"
+  },
+  {
+    "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518289.html",
+    "publishedAt": "2026-12-21T06:39:21.000Z",
+    "excerpt": "把“人机共生社会”装进一个手机App",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:37.817Z"
+  },
+  {
     "title": "36氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资",
     "sourceName": "36氪",
     "sourceUrl": "https://36kr.com/p/4121476587409673?f=rss",
@@ -143,6 +266,15 @@
     "excerpt": "作者 | 乔钰杰 编辑 | 袁斯来 本文约5000字，建议阅读12分钟 硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数千万元种子轮融资，机构股东包括愉悦资本、险峰长青（K…",
     "scenes": [],
     "collectedAt": "2026-12-21T13:11:46.448Z"
+  },
+  {
+    "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+    "sourceName": "量子位",
+    "sourceUrl": "https://www.qbitai.com/2026/12/518286.html",
+    "publishedAt": "2026-12-21T04:16:35.000Z",
+    "excerpt": "",
+    "scenes": [],
+    "collectedAt": "2026-12-22T01:10:37.817Z"
   },
   {
     "title": "AI时代最酷的生活方式，让我们在鄞州山林溪见证！",
@@ -866,18 +998,18 @@
     "collectedAt": "2026-12-17T13:12:13.999Z"
   },
   {
-    "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+    "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-17T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-17T13:12:19.869Z"
   },
   {
-    "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+    "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-17T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -1050,18 +1182,18 @@
     "collectedAt": "2026-12-16T13:10:44.982Z"
   },
   {
-    "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+    "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-16T14:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-16T13:10:44.982Z"
   },
   {
-    "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+    "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-16T14:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -1776,18 +1908,18 @@
     "collectedAt": "2026-12-14T13:15:21.201Z"
   },
   {
-    "title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
+    "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-14T15:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-14T13:15:21.201Z"
   },
   {
-    "title": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
+    "title": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-14T15:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -2009,18 +2141,18 @@
     "collectedAt": "2026-12-13T13:12:01.030Z"
   },
   {
-    "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+    "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-13T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-13T13:12:02.189Z"
   },
   {
-    "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+    "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-13T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -2654,18 +2786,18 @@
     "collectedAt": "2026-12-10T13:14:42.908Z"
   },
   {
-    "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
+    "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-10T13:14:44.173Z"
   },
   {
-    "title": "打通AI Native交付最后一公里：快手主站服务端智能化验证实践｜AICon北京",
+    "title": "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/I8B9oaV5fNTcLVdqd7dC?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/dd9EKWeQLqQYxIRDAJYf?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-10T12:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -2681,6 +2813,15 @@
     "collectedAt": "2026-12-11T01:15:58.247Z"
   },
   {
+    "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-10T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-10T13:14:44.173Z"
+  },
+  {
     "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY?utm_source=rss&utm_medium=article",
@@ -2689,15 +2830,6 @@
     "scenes": [
       "office"
     ],
-    "collectedAt": "2026-12-10T13:14:44.173Z"
-  },
-  {
-    "title": "AI 原生架构的演进与治理：基于网关、沙箱与异构调度构建生产级智能体底座｜AICon北京",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/0VoMNfWX443xsH9bkoO9?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-12-10T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
     "collectedAt": "2026-12-10T13:14:44.173Z"
   },
   {
@@ -2940,18 +3072,18 @@
     "collectedAt": "2026-12-09T13:14:21.934Z"
   },
   {
-    "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
+    "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-09T12:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-09T13:14:23.517Z"
   },
   {
-    "title": "生产级业务智能体评测：端到端可控架构与业务实践｜AICon北京",
+    "title": "AWS Context 正式上线，为业务智能体提供免费共享图谱",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/N4z6iQidbP5vQJUCeBdy?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/zcQEV2AMxuQefvR7BEdX?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-09T12:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -2994,6 +3126,15 @@
     "collectedAt": "2026-12-09T13:14:20.252Z"
   },
   {
+    "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-09T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-09T13:14:23.517Z"
+  },
+  {
     "title": "Cloudflare 面向 AI 智能体开源 Kitesurf 浏览器引擎",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/X9zGk2th5TVrLs90qAMN?utm_source=rss&utm_medium=article",
@@ -3002,15 +3143,6 @@
     "scenes": [
       "coding"
     ],
-    "collectedAt": "2026-12-09T13:14:23.517Z"
-  },
-  {
-    "title": "当 Agent 轨迹成为核心数据：蚂蚁 Stargazer 数据引擎实践｜AICon北京",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/1aiAhllDfNvmrdI7eAmg?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-12-09T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
     "collectedAt": "2026-12-09T13:14:23.517Z"
   },
   {
@@ -3742,17 +3874,6 @@
     "collectedAt": "2026-12-06T13:09:47.787Z"
   },
   {
-    "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-12-06T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [
-      "image"
-    ],
-    "collectedAt": "2026-12-06T13:09:47.787Z"
-  },
-  {
     "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
@@ -3760,6 +3881,17 @@
     "excerpt": "点击查看原文>",
     "scenes": [
       "coding"
+    ],
+    "collectedAt": "2026-12-06T13:09:47.787Z"
+  },
+  {
+    "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-06T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [
+      "image"
     ],
     "collectedAt": "2026-12-06T13:09:47.787Z"
   },
@@ -3813,15 +3945,6 @@
     "collectedAt": "2026-12-06T13:09:45.089Z"
   },
   {
-    "title": "36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资",
-    "sourceName": "36氪",
-    "sourceUrl": "https://36kr.com/p/4099771664581636?f=rss",
-    "publishedAt": "2026-12-06T01:00:00.000Z",
-    "excerpt": "图源/企业 本文约2100字，建议阅读5分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨和品牌建设。 Riingvo是一家面向女性的新一…",
-    "scenes": [],
-    "collectedAt": "2026-12-06T01:09:21.801Z"
-  },
-  {
     "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
     "sourceName": "36氪",
     "sourceUrl": "https://36kr.com/newsflashes/4100006855361536?f=rss",
@@ -3829,6 +3952,15 @@
     "excerpt": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美…",
     "scenes": [],
     "collectedAt": "2026-12-06T01:09:21.803Z"
+  },
+  {
+    "title": "36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资",
+    "sourceName": "36氪",
+    "sourceUrl": "https://36kr.com/p/4099771664581636?f=rss",
+    "publishedAt": "2026-12-06T01:00:00.000Z",
+    "excerpt": "图源/企业 本文约2100字，建议阅读5分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨和品牌建设。 Riingvo是一家面向女性的新一…",
+    "scenes": [],
+    "collectedAt": "2026-12-06T01:09:21.801Z"
   },
   {
     "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
@@ -3849,6 +3981,15 @@
     "collectedAt": "2026-12-05T13:10:02.312Z"
   },
   {
+    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-12-05T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-12-05T13:10:02.312Z"
+  },
+  {
     "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
@@ -3857,15 +3998,6 @@
     "scenes": [
       "coding"
     ],
-    "collectedAt": "2026-12-05T13:10:02.312Z"
-  },
-  {
-    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-12-05T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
     "collectedAt": "2026-12-05T13:10:02.312Z"
   },
   {
@@ -4711,18 +4843,18 @@
     "collectedAt": "2026-12-02T13:15:40.188Z"
   },
   {
-    "title": "LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限",
+    "title": "从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-02T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-12-02T13:15:41.563Z"
   },
   {
-    "title": "从 AI 研发管线到云端 Agent 平台：网易互娱 Agent Infra 的建设与演进｜AICon北京",
+    "title": "LLM 可靠性分层机制实测：准确率、有效产出率与验证机制的局限",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/wjxmYkIueiDqTyphj0JE?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/QvSJ0tyVuUJ8bK4ZxkO2?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-12-02T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -5496,18 +5628,18 @@
     "collectedAt": "2026-11-30T13:14:06.595Z"
   },
   {
-    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-29T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-29T13:10:05.172Z"
   },
   {
-    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-29T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -5848,15 +5980,6 @@
     "collectedAt": "2026-11-27T13:11:42.619Z"
   },
   {
-    "title": "淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-11-27T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
-    "collectedAt": "2026-11-27T13:11:43.910Z"
-  },
-  {
     "title": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL?utm_source=rss&utm_medium=article",
@@ -5864,6 +5987,15 @@
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-29T01:10:15.638Z"
+  },
+  {
+    "title": "淘天集团 AI 研发负责人吕承飞（吕行）已确认出席 AICon北京，分享淘宝 AI 原生研发系统实战",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/Y6xTPR1bRWqmNNakCtXm?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-11-27T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-11-27T13:11:43.910Z"
   },
   {
     "title": "DeepSeek APP突然更新账单，网友：要收费了？",
@@ -6496,15 +6628,6 @@
     "collectedAt": "2026-11-24T13:12:38.968Z"
   },
   {
-    "title": "谷歌发现，技术债务会通过“智能体分心”导致编码智能体偏离正轨",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/sFmubmDWkulIOTBLX0Dr?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-11-24T13:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
-    "collectedAt": "2026-11-24T13:12:38.968Z"
-  },
-  {
     "title": "小鹏发布图灵世界模型 WorldGPT",
     "sourceName": "36氪",
     "sourceUrl": "https://36kr.com/newsflashes/4083764431776385?f=rss",
@@ -6514,6 +6637,15 @@
       "coding"
     ],
     "collectedAt": "2026-11-24T13:12:37.579Z"
+  },
+  {
+    "title": "谷歌发现，技术债务会通过“智能体分心”导致编码智能体偏离正轨",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/sFmubmDWkulIOTBLX0Dr?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-11-24T13:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
+    "collectedAt": "2026-11-24T13:12:38.968Z"
   },
   {
     "title": "最前线丨联想擎天发布敦煌城市超级智能体，统一多模态交互入口",
@@ -7052,18 +7184,18 @@
     "collectedAt": "2026-11-22T13:09:59.804Z"
   },
   {
-    "title": "亚马逊云科技推出 TorchNeuron，可以直接在 AWS Trainium 上运行 PyTorch 模型，无需任何修改",
+    "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/XhtWUmaolJECUhPX2jzY?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/721YPdyIZ1D8xz20D22C?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-22T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-22T13:10:01.594Z"
   },
   {
-    "title": "智能体身份国际标准化：体系布局与研制实践｜AICon北京",
+    "title": "亚马逊云科技推出 TorchNeuron，可以直接在 AWS Trainium 上运行 PyTorch 模型，无需任何修改",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/721YPdyIZ1D8xz20D22C?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/XhtWUmaolJECUhPX2jzY?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-22T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -7186,15 +7318,6 @@
     "collectedAt": "2026-11-21T13:10:02.091Z"
   },
   {
-    "title": "Entire Git Forge：面向编码智能体重构 Git 协作方式",
-    "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/6swrOq5xUXwVqrREwJwc?utm_source=rss&utm_medium=article",
-    "publishedAt": "2026-11-21T10:00:00.000Z",
-    "excerpt": "点击查看原文>",
-    "scenes": [],
-    "collectedAt": "2026-11-21T13:10:02.091Z"
-  },
-  {
     "title": "TaoDesign 的知识工程实践：从设计资产到 Agent 持续进化｜AICon北京",
     "sourceName": "InfoQ 中文",
     "sourceUrl": "https://www.infoq.cn/article/vhoobUFbLs2hUlTBA4HZ?utm_source=rss&utm_medium=article",
@@ -7203,6 +7326,15 @@
     "scenes": [
       "image"
     ],
+    "collectedAt": "2026-11-21T13:10:02.091Z"
+  },
+  {
+    "title": "Entire Git Forge：面向编码智能体重构 Git 协作方式",
+    "sourceName": "InfoQ 中文",
+    "sourceUrl": "https://www.infoq.cn/article/6swrOq5xUXwVqrREwJwc?utm_source=rss&utm_medium=article",
+    "publishedAt": "2026-11-21T10:00:00.000Z",
+    "excerpt": "点击查看原文>",
+    "scenes": [],
     "collectedAt": "2026-11-21T13:10:02.091Z"
   },
   {
@@ -7721,18 +7853,18 @@
     "collectedAt": "2026-11-18T13:11:52.427Z"
   },
   {
-    "title": "基于昇腾算力的大模型推理加速研究与实践｜AICon北京",
+    "title": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/NbShAFtZqRSsFrsVu6aj?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-18T14:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-18T13:11:52.427Z"
   },
   {
-    "title": "800 个 MCP Server、5000 个工具，AI 智能体的“微服务危机”来了",
+    "title": "基于昇腾算力的大模型推理加速研究与实践｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/FrDlAvNIwkr8ttdvWMCC?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/NbShAFtZqRSsFrsVu6aj?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-18T14:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -8441,18 +8573,18 @@
     "collectedAt": "2026-11-15T01:09:36.650Z"
   },
   {
-    "title": "从提效到扩能：AI 驱动小团队的能力突破与组织演进｜AICon北京",
+    "title": "AI 自动写 PR，模型反而最简单：Inkitt 如何应对 Webhook 重复、CI 失败与合并冲突",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/eTz8pt2LoALMvzvxj4aa?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/YRXscVHsTh0g6CVCJJ0D?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-14T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-11-14T13:09:55.262Z"
   },
   {
-    "title": "AI 自动写 PR，模型反而最简单：Inkitt 如何应对 Webhook 重复、CI 失败与合并冲突",
+    "title": "从提效到扩能：AI 驱动小团队的能力突破与组织演进｜AICon北京",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/YRXscVHsTh0g6CVCJJ0D?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/eTz8pt2LoALMvzvxj4aa?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-11-14T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -13251,18 +13383,18 @@
     "collectedAt": "2026-10-18T01:25:00.403Z"
   },
   {
-    "title": "Java 近期新闻：JobRunr 9、OpenXava 8、Quarkus、LangChain4j、JNoSQL、Lathe",
+    "title": "The World Is Not a Dataset - Building AI Systems That Continuously Learn from Reality｜QCon上海",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/AF1qxLVCRls3R6MdWwBh?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/JMZ6WUx4a4cVqAwhwviU?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-10-17T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-10-17T13:14:26.312Z"
   },
   {
-    "title": "The World Is Not a Dataset - Building AI Systems That Continuously Learn from Reality｜QCon上海",
+    "title": "Java 近期新闻：JobRunr 9、OpenXava 8、Quarkus、LangChain4j、JNoSQL、Lathe",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/JMZ6WUx4a4cVqAwhwviU?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/AF1qxLVCRls3R6MdWwBh?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-10-17T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
@@ -16197,18 +16329,18 @@
     "collectedAt": "2026-09-29T07:59:23.782Z"
   },
   {
-    "title": "可控、可测、可进化——B2B跨境支付的 AI 驾驭实践｜QCon上海",
+    "title": "谷歌 Kotlin 版 ADK 实现与 Python 版功能对齐，支持端侧 AI",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/UC6jk6tu7fWE5bDO8oQw?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/sQV4EomjPP0J3hM3lyF9?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-09-27T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
     "collectedAt": "2026-09-29T07:59:24.422Z"
   },
   {
-    "title": "谷歌 Kotlin 版 ADK 实现与 Python 版功能对齐，支持端侧 AI",
+    "title": "可控、可测、可进化——B2B跨境支付的 AI 驾驭实践｜QCon上海",
     "sourceName": "InfoQ 中文",
-    "sourceUrl": "https://www.infoq.cn/article/sQV4EomjPP0J3hM3lyF9?utm_source=rss&utm_medium=article",
+    "sourceUrl": "https://www.infoq.cn/article/UC6jk6tu7fWE5bDO8oQw?utm_source=rss&utm_medium=article",
     "publishedAt": "2026-09-27T10:00:00.000Z",
     "excerpt": "点击查看原文>",
     "scenes": [],
